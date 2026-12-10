@@ -32,6 +32,7 @@ website:
           - gap-year/orange-book/ob5-pt1.qmd
           - gap-year/orange-book/ob5-pt2.qmd
           - gap-year/orange-book/ob6.qmd
+          - gap-year/orange-book/ob6-appendix.qmd
       - section: "Topology"
         collapsed: true
         contents:
