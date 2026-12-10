@@ -51,7 +51,11 @@ This is telling us that for nice spectra, within a certain range computing Ext g
 
 Now we consider the following diagram to obtain our desired $v_n$-map on $Y$.
 
+![](/images/ASS-diag.png){width="75%" fig-align="center"}
 
+To my understanding, the map $i$ is induced at each stage by the unit map $e:S^0\rightarrow R$ of the ring spectrum $R$. Yes, $\Ext(-,R)$ is contravariant, but so is $H^*(-)$, so that applying both of them effectively cancel out the contravariance. This interpretation of the map $i$ also seems like the best choice since we're comparing the sphere spectrum $S^0$ on the left side to the spectrum $R$ on the right. Ravenel doesn't clarify this, so I was a little confused, but I think this is the right take.
+
+The map $\phi$ is the "approximation" map from the previous theorem, and the map $\lambda$ is the change of rings map induced by the restriction of scalars along the inclusion of the sub-Hopf algebra $E(Q_n)\hookrightarrow \A_N$, since any $\A_N$-module is also an $E(Q_n)$-module. Referencing the discussion in the main post about connective Morava K-theory $k(n)$, we can recognize the left isomorphism as the collapse of the ASS computing the homotopy groups of this spectrum, where $P(v_n)$ is the polynomial algebra $\FF_p[v_n]$. On the right side, this isomorphism is due to the fact that $Q_n$ acts trivially on $H^*(R)$. In the AHSS for $K(n)^*(R)$, since $H^*(R)$ and $K(n)^*(R)$ ($K(n)_*(R)$) have the same rank, there is no room for differentials to do anything nontrivial, and no nonzero elements of $P(v_n)\otimes H^*(R)$ will get sent to zero in $K(n)_*(R)$.
 
 
 # The Smith construction
