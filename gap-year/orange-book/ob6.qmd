@@ -3,9 +3,10 @@ title: "Chapter 6: The Periodicity Theorem"
 date: 2026-12-10
 ---
 
-As the title suggests, this chapter (and post) will deal with the periodicity theorem and its proof. To remind ourselves, the theorem statement goes like this:
+As the title suggests, this chapter deals with the periodicity theorem and its proof. As a reminder, the theorem statement goes like this:
 
 :::{#thm-pdcty}
+**(Periodicity Theorem)**
 
 Let $X$ and $Y$ be $p$-local finite spectra of type $n$ where $n<\infty$.
 
@@ -13,10 +14,9 @@ Let $X$ and $Y$ be $p$-local finite spectra of type $n$ where $n<\infty$.
 
 2. Suppose $h:X\longrightarrow$ is a of spectra and that $f:\Sigma^{d}\longrightarrow X$ and $g:\Sigma^e Y \rightarrow Y$ are $v_n$-maps of $X$ and $Y$, respectively. Then there are positive integers $i$ and $j$ with $di=ej$ such that the following diagram commutes up to homotopy.
 
-![](/images/pdcty-diag2.png){width="70%" fig-align="center"}
+![](/images/pdcty-diag2.png){width="60%" fig-align="center"}
 
 Moreover, $i$ and $j$ can be chosen independently of $h$.
-
 :::
 
 Recall that for the case of $n=0$, the theorem is rather uninteresting since the degree $p$ map is defined for any spectrum and satisfies the theorem. Thus, for the sake of keeping things nontrivial we'll assume that $n>0$ from here on out.
@@ -32,6 +32,7 @@ Now $\mathbf{V}_n$ is actually a full subcategory of $\mathbf{FH}_{(p)}$ since w
 Going forward all spectra will be assumed to be $p$-local for a fixed prime $p$ and finite. For a spectrum $X$, let $R=DX\wedge X$. From the last chapter we know that $R$ is a ring spectrum with unit map $e:S^0\rightarrow R$ induced by the identity map on $X$. One of the core ideas in this proof is that we can study a $v_n$-map $f:\Sigma^d X\rightarrow X$ by studying its adjoint $\hat{f}:S^d\rightarrow DX\wedge X$. This is an element of $\pi_d(R)$. The proof that $\mathbf{V}_n$ is thick will rely on the 4 following lemmas:
 
 :::{#lem-ob6.1}
+**&nbsp;**
 
 If $f$ is a $v_n$-map then there exists an integer $i>0$ such that the induced map 
 
@@ -43,20 +44,23 @@ is equivalent to multiplication by some power of $v_n$.
 :::
 
 :::{#lem-ob6.2}
+**&nbsp;**
 
 If $f$ is a $v_n$-map, then there exists an integer $i>0$ such that $\hat{f}^i$ is central in $\pi_*(R)$.
 :::
 
 :::{#lem-ob6.3}
+**&nbsp;**
 
 If $X$ has two $v_n$-maps $f$ and $g$, then there exist positive integers $i$ and $j$ such that $f^i=g^j$ (i.e. homotopic).
 :::
 
 :::{#lem-ob6.4}
+**&nbsp;**
 
 If $X$ and $Y$ are spectra with $v_n$-maps $f$ and $g$, then there exist positive integers $i$ and $j$ such that the following diagram commutes
 
-![](/images/pdcty-diag2.png){width="70%" fig-align="center"}
+![](/images/pdcty-diag2.png){width="60%" fig-align="center"}
 
 :::
 
@@ -70,10 +74,10 @@ The full subcategory $\mathbf{V}_n\in\mathbf{FH}_{(p)}$ is thick.
 
 :::{.proof}
 
-We need to show that $\mathbf{V}_n$ is closed under cofibrations and retracts. Let's start with retracts. Suppose $X\vee Y$ admits a $v_n$-map $f:\Sigma^d (X\vee Y)\rightarrow X\vee Y$. By @lem-ob6.2, $\hat{f}^i$ is central in $\pi_*(R)$ for some $i$ (here $R=D(X\vee Y)\wedge X\vee Y$). This means that its adjoint $f^i$ commutes with all self-maps of $X\vee Y$. In particular if $\rho:X\vee Y\rightarrow X\vee Y$ is the idempotent composition
+We need to show that $\mathbf{V}_n$ is closed under cofibrations and retracts. Let's start with retracts. Suppose $X\vee Y$ admits a $v_n$-map $f:\Sigma^d (X\vee Y)\rightarrow X\vee Y$. By @lem-ob6.2, $\hat{f}^i$ is central in $\pi_*(R)$ for some $i$ (here $R=D(X\vee Y)\wedge X\vee Y$). This means that its adjoint $f^i$ commutes with all self-maps of $X\vee Y$. In particular if $\rho$ is the composite self-map
 
 $$
-X\vee Y\xrightarrow{r} X\xrightarrow{i} X\vee Y
+\rho: X \vee Y \xrightarrow{r} X \xrightarrow{i} X \vee Y
 $$
 
 of the retraction and inclusion of $X$, we have that $f^i\rho=\Sigma^{di} \rho f^i$. Since $f^i$ will still be a $v_n$-map, we can abuse the notation slightly and denote $f^i$ by $f$. Let's now consider the composition
@@ -82,10 +86,10 @@ $$
 \Sigma^d X\xrightarrow{\Sigma^d i} \Sigma^d(X\vee Y) \xrightarrow{f} X\vee Y\xrightarrow{r} X
 $$
 
-which we'll call $g$. Since $K(n)_*$ is a homology theory, $K(n)_*(f)$ splits over the wedge sum and looking at $K(n)_*(g)$, this will be an isomorphism on $K(n)_*(X)$ because $f$ is a $v_n$-map and it commutes with $\rho$. The fact that $K(m)_*(g)$ is the trivial map follows in a similar but easier way, and thus we see that $g$ is a $v_n$-map on $X$, so $\mathbf{V}_n$ is closed under retractions.
+which we'll call $g$. Since $K(n)_*$ is a homology theory, $K(n)_*(f)$ splits over the wedge sum and looking at $K(n)_*(g)$, this will be an isomorphism on $K(n)_*(X)$ because $f$ is a $v_n$-map and that commutes with the splitting of $X\vee Y$. The fact that $K(m)_*(g)$ is the trivial map follows in a similar but easier way, and thus we see that $g$ is a $v_n$-map on $X$, so $\mathbf{V}_n$ is closed under retractions.
 
 
-For cofibrations, suppose that $X$ and $Y$ are two spectra with $v_n$-maps $f$ and $g$ and that we have a map $h:X\rightarrow Y$. We must show that $C_h$ admits a $v_n$-map. By @lem-ob6.4 we can replace $f$ and $g$ by suitable powers to have $hf\simeq gh$. Using this, we can complete the following diagram with the map $\ell$ so that it commutes.
+For cofibrations, suppose that $X$ and $Y$ are two spectra with $v_n$-maps $f$ and $g$ and that we have a map $h:X\rightarrow Y$. We must show that $C_h$ admits a $v_n$-map. By @lem-ob6.4 we can replace $f$ and $g$ by suitable powers to have $hf\simeq gh$. Using this, we can complete the following diagram with the map $\ell$.
 
 ![](/images/thickness-diag1.png){width="70%" fig-align="center"}
 
@@ -93,7 +97,7 @@ The rows of this diagram are both cofiber sequences so they induce LES in $K(n)_
 
 We still need that $K(m)_*(\ell)=0$ for $m\neq n$, which actually doesn't follow automatically from what we're given. However, from the diagram
 
-![](/images/thickness-diag2.png){width="60%" fig-align="center"}
+![](/images/thickness-diag2.png){width="70%" fig-align="center"}
 
 One can perform a quick diagram chase to verify that $K(m)_*(\ell^2)=\ell^2_*$ is the zero map, so that $\ell^2$ is the desired $v_n$-map on $C_h$. This completes the proof of thickness because in the stable homotopy category we can always extend the cofiber sequence $X\xrightarrow{f} Y\rightarrow C_f$ infinitely in both directions, and so if we are given that two out of the three spaces in the original sequence are in $\mathbf{V}_n$, then the other will be as well.
 :::
@@ -130,7 +134,7 @@ $$
 
 The only primitives for odd primes are $\tau_0$ and $\xi_1^{p^i}$ which correspond to the Bockstein $\beta$ and the reduced $p$-powers $P^{p^i}$.
 
-Let $P_t^s\in \A$ denote the element dual to $\xi^{p^t}_s$ with respect to the monomial basis of $\A_*$ for $t>s\geq 0$. For $p$ odd, let $Q_i\in \A$ denote the element dual to $\tau_i$ with respect to the monomial basis of $\A_*$. When $p=2$, let $Q_i=P^0_{i+1}$. These elements satisfy $(P^s_t)^p$ and $(Q_i)^2$. We will use these operators to construct chain complexes for an $\A$-module $M$. Clearly $Q_i$ is already a boundary operator. For $P_t^s$ when $p$ is odd, we define two isomorphic copies of $M$, $M_+$ and $M_-$. For $(m_+,m_-)\in M_+\oplus M_-$, define $d(m_+)=(P_t^s m)_-$ and $d(m_-)=((P^s_t)^{p-1}m)_+$. This will produce a chain complex on $M_+\oplus M_-$. This leads us to the following definition.
+Let $P_t^s\in \A$ denote the element dual to $\xi^{p^t}_s" class="math display" style="text-align: center; position: relative;"> with respect to the monomial basis of $\A_*$ for $t>s\geq 0$. For $p$ odd, let $Q_i\in \A$ denote the element dual to $\tau_i$ with respect to the monomial basis of $\A_*$. When $p=2$, let $Q_i=P^0_{i+1}$. These elements satisfy $(P^s_t)^p$ and $(Q_i)^2$. We will use these operators to construct chain complexes for an $\A$-module $M$. Clearly $Q_i$ is already a boundary operator. For $P_t^s$ when $p$ is odd, we define two isomorphic copies of $M$, $M_+$ and $M_-$. For $(m_+,m_-)\in M_+\oplus M_-$, define $d(m_+)=(P_t^s m)_-$ and $d(m_-)=((P^s_t)^{p-1}m)_+$. This will produce a chain complex on $M_+\oplus M_-$. This leads us to the following definition.
 
 :::{#def-Margolis}
 **(Margolis Homology)**
@@ -141,6 +145,7 @@ For an $\A$-module $M$, $H_*(M;Q_i)$ and $H_*(M,P^s_t)$ are the homology groups 
 We are also interested in the subalgebras generated by the $P_t^s$'s and $Q_i$'s, which are the truncated polynomial ring $\FF_p[T]/(T^p)$ and the exterior algebra $E(Q_i)$, respectively. With some extra steps that Ravenel (kinda) elaborates on, we have the following important result.
 
 :::{#prop-Margolis-freeness}
+**&nbsp;**
 
 An $\A$-module $M$ is free over the subalgebra generated by $P^s_t$ with $s<t$ or one of the $Q_i$ if and only if the corresponding Margolis homology group is trivial. 
 :::
@@ -190,6 +195,7 @@ The computations that Ravenel gets into after making the strongly type $n$ defin
 Having defined strongly type $n$ spectra, the next step is to prove the theorem below.
 
 :::{#thm-strong-vn-map}
+**&nbsp;**
 
 Let $Y$ be a finite spectrum that is strongly type $n$. Then $Y$ admits a $v_n$-map.
 :::
@@ -199,6 +205,7 @@ This step is where the meat of the computations lies. Strongly type $n$ is based
 This is great news, but strongly type $n$ turns out to be a severely restrictive criteria for a given spectra, and it's hard to find a concrete example. The real difficulties arise in part 1. of the definition of strongly type $n$. Recall that we need a concrete example to ensure that the defintion isn't vacuous. To resolve this, we define the following weaker notion.
 
 :::{#def-partially-type-n}
+**(Partially type $n$)**
 
 A finite $p$-local spectrum $X$ is partially type $n$ if it satisfies conditions 2. and 3. of the strongly type $n$ defintion, and each $Q_i$ and $P^0_t$ for $i<n$ and $t\le n$ act nontrivially on $H^*(X)$.
 :::

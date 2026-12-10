@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-12-06">
+<meta name="dcterms.date" content="2026-12-10">
 
 <title>Chapter 6: The Periodicity Theorem – A Young Man’s Mathematical Journey</title>
 <style>
@@ -272,6 +272,12 @@ window.Quarto = {
  <span class="menu-text">Chapter 6: The Periodicity Theorem</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../gap-year/orange-book/ob6-appendix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 6: The Periodicity Theorem: Computational Appendix</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -330,6 +336,11 @@ window.Quarto = {
   <li><a href="#the-adams-spectral-sequence-and-morava-k-theory" id="toc-the-adams-spectral-sequence-and-morava-k-theory" class="nav-link" data-scroll-target="#the-adams-spectral-sequence-and-morava-k-theory">The Adams spectral sequence and Morava K-theory</a></li>
   <li><a href="#strongly-type-n" id="toc-strongly-type-n" class="nav-link" data-scroll-target="#strongly-type-n">Strongly type <span class="math inline">\(n\)</span></a></li>
   </ul></li>
+  <li><a href="#computations" id="toc-computations" class="nav-link" data-scroll-target="#computations">Computations</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a>
+  <ul class="collapse">
+  <li><a href="#final-thoughts" id="toc-final-thoughts" class="nav-link" data-scroll-target="#final-thoughts">Final thoughts</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -349,7 +360,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 6, 2026</p>
+      <p class="date">December 10, 2026</p>
     </div>
   </div>
   
@@ -361,16 +372,17 @@ window.Quarto = {
 </header>
 
 
-<p>As the title suggests, this chapter (and post) will deal with the periodicity theorem and its proof. To remind ourselves, the theorem statement goes like this:</p>
+<p>As the title suggests, this chapter deals with the periodicity theorem and its proof. As a reminder, the theorem statement goes like this:</p>
 <div id="thm-pdcty" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1</strong></span> Let <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> be <span class="math inline">\(p\)</span>-local finite spectra of type <span class="math inline">\(n\)</span> where <span class="math inline">\(n&lt;\infty\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 1</strong></span> <strong>(Periodicity Theorem)</strong></p>
+<p>Let <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> be <span class="math inline">\(p\)</span>-local finite spectra of type <span class="math inline">\(n\)</span> where <span class="math inline">\(n&lt;\infty\)</span>.</p>
 <ol type="1">
 <li><p>There is a self-map <span class="math inline">\(f:\Sigma^{d}\longrightarrow X\)</span> for some <span class="math inline">\(i\geq 0\)</span> such that <span class="math inline">\(K(n)_*(f)\)</span> is an isomorphism and <span class="math inline">\(K(m)_*(f)\)</span> is trivial for <span class="math inline">\(m&gt;n\)</span>. Such a map <span class="math inline">\(f\)</span> is called a <em><span class="math inline">\(v_n\)</span>-map</em>.</p></li>
 <li><p>Suppose <span class="math inline">\(h:X\longrightarrow\)</span> is a of spectra and that <span class="math inline">\(f:\Sigma^{d}\longrightarrow X\)</span> and <span class="math inline">\(g:\Sigma^e Y \rightarrow Y\)</span> are <span class="math inline">\(v_n\)</span>-maps of <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span>, respectively. Then there are positive integers <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span> with <span class="math inline">\(di=ej\)</span> such that the following diagram commutes up to homotopy.</p></li>
 </ol>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../../images/pdcty-diag2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+<p><img src="../../images/pdcty-diag2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:60.0%"></p>
 </figure>
 </div>
 <p>Moreover, <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span> can be chosen independently of <span class="math inline">\(h\)</span>.</p>
@@ -383,23 +395,27 @@ window.Quarto = {
 <h1>The thickness of <span class="math inline">\(\mathbf{V}_n\)</span></h1>
 <p>Going forward all spectra will be assumed to be <span class="math inline">\(p\)</span>-local for a fixed prime <span class="math inline">\(p\)</span> and finite. For a spectrum <span class="math inline">\(X\)</span>, let <span class="math inline">\(R=DX\wedge X\)</span>. From the last chapter we know that <span class="math inline">\(R\)</span> is a ring spectrum with unit map <span class="math inline">\(e:S^0\rightarrow R\)</span> induced by the identity map on <span class="math inline">\(X\)</span>. One of the core ideas in this proof is that we can study a <span class="math inline">\(v_n\)</span>-map <span class="math inline">\(f:\Sigma^d X\rightarrow X\)</span> by studying its adjoint <span class="math inline">\(\hat{f}:S^d\rightarrow DX\wedge X\)</span>. This is an element of <span class="math inline">\(\pi_d(R)\)</span>. The proof that <span class="math inline">\(\mathbf{V}_n\)</span> is thick will rely on the 4 following lemmas:</p>
 <div id="lem-ob6.1" class="theorem lemma">
-<p><span class="theorem-title"><strong>Lemma 1</strong></span> If <span class="math inline">\(f\)</span> is a <span class="math inline">\(v_n\)</span>-map then there exists an integer <span class="math inline">\(i&gt;0\)</span> such that the induced map</p>
+<p><span class="theorem-title"><strong>Lemma 1</strong></span> <strong>&nbsp;</strong></p>
+<p>If <span class="math inline">\(f\)</span> is a <span class="math inline">\(v_n\)</span>-map then there exists an integer <span class="math inline">\(i&gt;0\)</span> such that the induced map</p>
 <p><span class="math display">\[
 K(n)_*(f^i):K(n)_*(X)\rightarrow K(n)_*(X)
 \]</span></p>
 <p>is equivalent to multiplication by some power of <span class="math inline">\(v_n\)</span>.</p>
 </div>
 <div id="lem-ob6.2" class="theorem lemma">
-<p><span class="theorem-title"><strong>Lemma 2</strong></span> If <span class="math inline">\(f\)</span> is a <span class="math inline">\(v_n\)</span>-map, then there exists an integer <span class="math inline">\(i&gt;0\)</span> such that <span class="math inline">\(\hat{f}^i\)</span> is central in <span class="math inline">\(\pi_*(R)\)</span>.</p>
+<p><span class="theorem-title"><strong>Lemma 2</strong></span> <strong>&nbsp;</strong></p>
+<p>If <span class="math inline">\(f\)</span> is a <span class="math inline">\(v_n\)</span>-map, then there exists an integer <span class="math inline">\(i&gt;0\)</span> such that <span class="math inline">\(\hat{f}^i\)</span> is central in <span class="math inline">\(\pi_*(R)\)</span>.</p>
 </div>
 <div id="lem-ob6.3" class="theorem lemma">
-<p><span class="theorem-title"><strong>Lemma 3</strong></span> If <span class="math inline">\(X\)</span> has two <span class="math inline">\(v_n\)</span>-maps <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span>, then there exist positive integers <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span> such that <span class="math inline">\(f^i=g^j\)</span> (i.e.&nbsp;homotopic).</p>
+<p><span class="theorem-title"><strong>Lemma 3</strong></span> <strong>&nbsp;</strong></p>
+<p>If <span class="math inline">\(X\)</span> has two <span class="math inline">\(v_n\)</span>-maps <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span>, then there exist positive integers <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span> such that <span class="math inline">\(f^i=g^j\)</span> (i.e.&nbsp;homotopic).</p>
 </div>
 <div id="lem-ob6.4" class="theorem lemma">
-<p><span class="theorem-title"><strong>Lemma 4</strong></span> If <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are spectra with <span class="math inline">\(v_n\)</span>-maps <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span>, then there exist positive integers <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span> such that the following diagram commutes</p>
+<p><span class="theorem-title"><strong>Lemma 4</strong></span> <strong>&nbsp;</strong></p>
+<p>If <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are spectra with <span class="math inline">\(v_n\)</span>-maps <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span>, then there exist positive integers <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span> such that the following diagram commutes</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../../images/pdcty-diag2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+<p><img src="../../images/pdcty-diag2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:60.0%"></p>
 </figure>
 </div>
 </div>
@@ -409,16 +425,16 @@ K(n)_*(f^i):K(n)_*(X)\rightarrow K(n)_*(X)
 <p>The full subcategory <span class="math inline">\(\mathbf{V}_n\in\mathbf{FH}_{(p)}\)</span> is thick.</p>
 </div>
 <div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span>We need to show that <span class="math inline">\(\mathbf{V}_n\)</span> is closed under cofibrations and retracts. Let’s start with retracts. Suppose <span class="math inline">\(X\vee Y\)</span> admits a <span class="math inline">\(v_n\)</span>-map <span class="math inline">\(f:\Sigma^d (X\vee Y)\rightarrow X\vee Y\)</span>. By <a href="#lem-ob6.2" class="quarto-xref">Lemma&nbsp;2</a>, <span class="math inline">\(\hat{f}^i\)</span> is central in <span class="math inline">\(\pi_*(R)\)</span> for some <span class="math inline">\(i\)</span> (here <span class="math inline">\(R=D(X\vee Y)\wedge X\vee Y\)</span>). This means that its adjoint <span class="math inline">\(f^i\)</span> commutes with all self-maps of <span class="math inline">\(X\vee Y\)</span>. In particular if <span class="math inline">\(\rho:X\vee Y\rightarrow X\vee Y\)</span> is the idempotent composition</p>
+<p><span class="proof-title"><em>Proof</em>. </span>We need to show that <span class="math inline">\(\mathbf{V}_n\)</span> is closed under cofibrations and retracts. Let’s start with retracts. Suppose <span class="math inline">\(X\vee Y\)</span> admits a <span class="math inline">\(v_n\)</span>-map <span class="math inline">\(f:\Sigma^d (X\vee Y)\rightarrow X\vee Y\)</span>. By <a href="#lem-ob6.2" class="quarto-xref">Lemma&nbsp;2</a>, <span class="math inline">\(\hat{f}^i\)</span> is central in <span class="math inline">\(\pi_*(R)\)</span> for some <span class="math inline">\(i\)</span> (here <span class="math inline">\(R=D(X\vee Y)\wedge X\vee Y\)</span>). This means that its adjoint <span class="math inline">\(f^i\)</span> commutes with all self-maps of <span class="math inline">\(X\vee Y\)</span>. In particular if <span class="math inline">\(\rho\)</span> is the composite self-map</p>
 <p><span class="math display">\[
-X\vee Y\xrightarrow{r} X\xrightarrow{i} X\vee Y
+\rho: X \vee Y \xrightarrow{r} X \xrightarrow{i} X \vee Y
 \]</span></p>
 <p>of the retraction and inclusion of <span class="math inline">\(X\)</span>, we have that <span class="math inline">\(f^i\rho=\Sigma^{di} \rho f^i\)</span>. Since <span class="math inline">\(f^i\)</span> will still be a <span class="math inline">\(v_n\)</span>-map, we can abuse the notation slightly and denote <span class="math inline">\(f^i\)</span> by <span class="math inline">\(f\)</span>. Let’s now consider the composition</p>
 <p><span class="math display">\[
 \Sigma^d X\xrightarrow{\Sigma^d i} \Sigma^d(X\vee Y) \xrightarrow{f} X\vee Y\xrightarrow{r} X
 \]</span></p>
-<p>which we’ll call <span class="math inline">\(g\)</span>. Since <span class="math inline">\(K(n)_*\)</span> is a homology theory, <span class="math inline">\(K(n)_*(f)\)</span> splits over the wedge sum and looking at <span class="math inline">\(K(n)_*(g)\)</span>, this will be an isomorphism on <span class="math inline">\(K(n)_*(X)\)</span> because <span class="math inline">\(f\)</span> is a <span class="math inline">\(v_n\)</span>-map and it commutes with <span class="math inline">\(\rho\)</span>. The fact that <span class="math inline">\(K(m)_*(g)\)</span> is the trivial map follows in a similar but easier way, and thus we see that <span class="math inline">\(g\)</span> is a <span class="math inline">\(v_n\)</span>-map on <span class="math inline">\(X\)</span>, so <span class="math inline">\(\mathbf{V}_n\)</span> is closed under retractions.</p>
-<p>For cofibrations, suppose that <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are two spectra with <span class="math inline">\(v_n\)</span>-maps <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> and that we have a map <span class="math inline">\(h:X\rightarrow Y\)</span>. We must show that <span class="math inline">\(C_h\)</span> admits a <span class="math inline">\(v_n\)</span>-map. By <a href="#lem-ob6.4" class="quarto-xref">Lemma&nbsp;4</a> we can replace <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> by suitable powers to have <span class="math inline">\(hf\simeq gh\)</span>. Using this, we can complete the following diagram with the map <span class="math inline">\(\ell\)</span> so that it commutes.</p>
+<p>which we’ll call <span class="math inline">\(g\)</span>. Since <span class="math inline">\(K(n)_*\)</span> is a homology theory, <span class="math inline">\(K(n)_*(f)\)</span> splits over the wedge sum and looking at <span class="math inline">\(K(n)_*(g)\)</span>, this will be an isomorphism on <span class="math inline">\(K(n)_*(X)\)</span> because <span class="math inline">\(f\)</span> is a <span class="math inline">\(v_n\)</span>-map and that commutes with the splitting of <span class="math inline">\(X\vee Y\)</span>. The fact that <span class="math inline">\(K(m)_*(g)\)</span> is the trivial map follows in a similar but easier way, and thus we see that <span class="math inline">\(g\)</span> is a <span class="math inline">\(v_n\)</span>-map on <span class="math inline">\(X\)</span>, so <span class="math inline">\(\mathbf{V}_n\)</span> is closed under retractions.</p>
+<p>For cofibrations, suppose that <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are two spectra with <span class="math inline">\(v_n\)</span>-maps <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> and that we have a map <span class="math inline">\(h:X\rightarrow Y\)</span>. We must show that <span class="math inline">\(C_h\)</span> admits a <span class="math inline">\(v_n\)</span>-map. By <a href="#lem-ob6.4" class="quarto-xref">Lemma&nbsp;4</a> we can replace <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> by suitable powers to have <span class="math inline">\(hf\simeq gh\)</span>. Using this, we can complete the following diagram with the map <span class="math inline">\(\ell\)</span>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../../images/thickness-diag1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
@@ -428,7 +444,7 @@ X\vee Y\xrightarrow{r} X\xrightarrow{i} X\vee Y
 <p>We still need that <span class="math inline">\(K(m)_*(\ell)=0\)</span> for <span class="math inline">\(m\neq n\)</span>, which actually doesn’t follow automatically from what we’re given. However, from the diagram</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../../images/thickness-diag2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:60.0%"></p>
+<p><img src="../../images/thickness-diag2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
 </figure>
 </div>
 <p>One can perform a quick diagram chase to verify that <span class="math inline">\(K(m)_*(\ell^2)=\ell^2_*\)</span> is the zero map, so that <span class="math inline">\(\ell^2\)</span> is the desired <span class="math inline">\(v_n\)</span>-map on <span class="math inline">\(C_h\)</span>. This completes the proof of thickness because in the stable homotopy category we can always extend the cofiber sequence <span class="math inline">\(X\xrightarrow{f} Y\rightarrow C_f\)</span> infinitely in both directions, and so if we are given that two out of the three spaces in the original sequence are in <span class="math inline">\(\mathbf{V}_n\)</span>, then the other will be as well.</p>
@@ -442,11 +458,11 @@ X\vee Y\xrightarrow{r} X\xrightarrow{i} X\vee Y
 \Ext_{\A}^{s,t}(H^*(R),\FF_p)
 \]</span></p>
 <p>The Steenrod algebra is a noncommutative Hopf algebra, so its structure is a bit complicated to describe so instead I’ll briefly describe its dual <span class="math inline">\(A_*\)</span>.</p>
-<p>If <span class="math inline">\(p=2\)</span>, as an algebra, <span class="math inline">\(\A_*\cong \FF_2[\xi_1,\x_2,...]\)</span> where <span class="math inline">\(|\xi_i|=2^i -1\)</span>. Its coproduct is given by</p>
+<p>If <span class="math inline">\(p=2\)</span>, as an algebra, <span class="math inline">\(\A_*\cong \FF_2[\xi_1,\xi_2,...]\)</span> where <span class="math inline">\(|\xi_i|=2^i -1\)</span>. Its coproduct is given by</p>
 <p><span class="math display">\[
 \Delta(\xi_n)=\sum_{0\leq i\leq n} \xi^{2^i}_{n-i}\otimes \xi_i
 \]</span></p>
-<p>By convention <span class="math inline">\(\xi_0=1\)</span>. The only primitive elements (i.e.&nbsp;elements such that <span class="math inline">\(\Delta(x)=x\otims 1+1 \otimes x\)</span>) are <span class="math inline">\(\xi^{2^i}_1\)</span>, which are dual to <span class="math inline">\(\Sq^{2^i}\)</span>. This corresponds to the fact that the <span class="math inline">\(\Sq^{2^i}\)</span> are the only indecomposable elements of <span class="math inline">\(\A\)</span>.</p>
+<p>By convention <span class="math inline">\(\xi_0=1\)</span>. The only primitive elements (i.e.&nbsp;elements such that <span class="math inline">\(\Delta(x)=x\otimes 1+1 \otimes x\)</span>) are <span class="math inline">\(\xi^{2^i}_1\)</span>, which are dual to <span class="math inline">\(\Sq^{2^i}\)</span>. This corresponds to the fact that the <span class="math inline">\(\Sq^{2^i}\)</span> are the only indecomposable elements of <span class="math inline">\(\A\)</span>.</p>
 <p>For <span class="math inline">\(p\geq 3\)</span>, as an algebra <span class="math inline">\(\A_*\cong \FF_p[\xi_1,\xi_2,...]\otimes E(\tau_0,\tau_1,...)\)</span> with <span class="math inline">\(|\xi_i|=2p^i -2\)</span> and <span class="math inline">\(|\tau_i|=2p^i-1\)</span>. Here, <span class="math inline">\(E(X)\)</span> means the exterior algebra generated the set <span class="math inline">\(X\)</span>. The coproduct is given by</p>
 <p><span class="math display">\[
 \Delta(\xi_n)=\sum_{0\leq i\leq n} \xi^{p^i}_{n-i}\otimes \xi_i
@@ -455,13 +471,14 @@ X\vee Y\xrightarrow{r} X\xrightarrow{i} X\vee Y
 \Delta(\tau_n)=\sum_{0\leq i\leq n} \xi^{p^i}_{n-i}\otimes \tau_i+\tau_n\otimes 1
 \]</span></p>
 <p>The only primitives for odd primes are <span class="math inline">\(\tau_0\)</span> and <span class="math inline">\(\xi_1^{p^i}\)</span> which correspond to the Bockstein <span class="math inline">\(\beta\)</span> and the reduced <span class="math inline">\(p\)</span>-powers <span class="math inline">\(P^{p^i}\)</span>.</p>
-<p>Let <span class="math inline">\(P_t^s\in \A\)</span> denote the element dual to <span class="math inline">\(\xi^{p^t}_s\)</span> with respect to the monomial basis of <span class="math inline">\(\A_*\)</span> for t&gt;s$. For <span class="math inline">\(p\)</span> odd, let <span class="math inline">\(Q_i\in \A\)</span> denote the element dual to <span class="math inline">\(\tau_i\)</span> with respect to the monomial basis of <span class="math inline">\(\A_*\)</span>. When <span class="math inline">\(p=2\)</span>, let <span class="math inline">\(Q_i=P^0_{i+1}\)</span>. These elements satisfy <span class="math inline">\((P^s_t)^p\)</span> and <span class="math inline">\((Q_i)^2\)</span>. We will use these operators to construct chain complexes for an <span class="math inline">\(\A\)</span>-module <span class="math inline">\(M\)</span>. Clearly <span class="math inline">\(Q_i\)</span> is already a boundary operator. For <span class="math inline">\(P_t^s\)</span> when <span class="math inline">\(p\)</span> is odd, we define two isomorphic copies of <span class="math inline">\(M\)</span>, <span class="math inline">\(M_+\)</span> and <span class="math inline">\(M_-\)</span>. For <span class="math inline">\((m_+,m_-)\in M_+\osum M_-\)</span>, define <span class="math inline">\(d(m_+)=(P_t^s m)_-\)</span> and <span class="math inline">\(d(m_-)=((P^s_t)^{p-1}m)_+\)</span>. This will produce a chain complex on <span class="math inline">\(M_+\osum M_-\)</span>. This leads us to the following definition.</p>
+<p>Let <span class="math inline">\(P_t^s\in \A\)</span> denote the element dual to $<sup>{p</sup>t}_s” class=“math display” style=“text-align: center; position: relative;”&gt; with respect to the monomial basis of <span class="math inline">\(\A_*\)</span> for <span class="math inline">\(t&gt;s\geq 0\)</span>. For <span class="math inline">\(p\)</span> odd, let <span class="math inline">\(Q_i\in \A\)</span> denote the element dual to <span class="math inline">\(\tau_i\)</span> with respect to the monomial basis of <span class="math inline">\(\A_*\)</span>. When <span class="math inline">\(p=2\)</span>, let <span class="math inline">\(Q_i=P^0_{i+1}\)</span>. These elements satisfy <span class="math inline">\((P^s_t)^p\)</span> and <span class="math inline">\((Q_i)^2\)</span>. We will use these operators to construct chain complexes for an <span class="math inline">\(\A\)</span>-module <span class="math inline">\(M\)</span>. Clearly <span class="math inline">\(Q_i\)</span> is already a boundary operator. For <span class="math inline">\(P_t^s\)</span> when <span class="math inline">\(p\)</span> is odd, we define two isomorphic copies of <span class="math inline">\(M\)</span>, <span class="math inline">\(M_+\)</span> and <span class="math inline">\(M_-\)</span>. For <span class="math inline">\((m_+,m_-)\in M_+\oplus M_-\)</span>, define <span class="math inline">\(d(m_+)=(P_t^s m)_-\)</span> and <span class="math inline">\(d(m_-)=((P^s_t)^{p-1}m)_+\)</span>. This will produce a chain complex on <span class="math inline">\(M_+\oplus M_-\)</span>. This leads us to the following definition.</p>
 <div id="def-Margolis" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1</strong></span> <strong>(Margolis Homology)</strong></p>
 <p>For an <span class="math inline">\(\A\)</span>-module <span class="math inline">\(M\)</span>, <span class="math inline">\(H_*(M;Q_i)\)</span> and <span class="math inline">\(H_*(M,P^s_t)\)</span> are the homology groups of the above chain complexes, which are colled the <strong>Margolis homology</strong> groups of <span class="math inline">\(M\)</span>. If <span class="math inline">\(M=H^*(X)\)</span>, we write <span class="math inline">\(H_*(X;Q_i)\)</span> and <span class="math inline">\(H_*(X;P^s_t)\)</span> for corresponding groups.</p>
 </div>
 <p>We are also interested in the subalgebras generated by the <span class="math inline">\(P_t^s\)</span>’s and <span class="math inline">\(Q_i\)</span>’s, which are the truncated polynomial ring <span class="math inline">\(\FF_p[T]/(T^p)\)</span> and the exterior algebra <span class="math inline">\(E(Q_i)\)</span>, respectively. With some extra steps that Ravenel (kinda) elaborates on, we have the following important result.</p>
 <div id="prop-Margolis-freeness">
+<p><strong>&nbsp;</strong></p>
 <p>An <span class="math inline">\(\A\)</span>-module <span class="math inline">\(M\)</span> is free over the subalgebra generated by <span class="math inline">\(P^s_t\)</span> with <span class="math inline">\(s&lt;t\)</span> or one of the <span class="math inline">\(Q_i\)</span> if and only if the corresponding Margolis homology group is trivial.</p>
 </div>
 <section id="the-adams-spectral-sequence-and-morava-k-theory" class="level2">
@@ -473,7 +490,7 @@ E_2 = H^s(X;K(n)^t)\cong H^s(X)\otimes_{\FF_p} K(n)^t
 <p>which converges to <span class="math inline">\(K(n)^{s+t}(X)\)</span>. We can write the <span class="math inline">\(E_2\)</span> page as the above tensor product because all of our spectra are finite and <span class="math inline">\(\FF_p\)</span> is a field (which are always the implicit cohomology coefficients unless explicitly stated otherwise). If one examines this spectral sequence, they’ll find that the first possibly nontrivial differential is an indecomposable cohomology operation of degree <span class="math inline">\(2p^n-1\)</span>, and must be <span class="math inline">\(Q_n\)</span>.</p>
 <p>Another connection is the following. We know that Morava K-theory corresponds to a spectrum <span class="math inline">\(K(n)\)</span> with homotopy groups given by its coefficient ring <span class="math inline">\(K(n)_*\cong \FF_p[v_n^{\pm 1}]\)</span>. Considering the connective Morava K-theory spectrum, <span class="math inline">\(k(n)\)</span>, its homotopy groups are the non-negative part of those of <span class="math inline">\(K(n)\)</span>, i.e.&nbsp;<span class="math inline">\(\pi_*(k(n))= k(n)_* \cong \FF_p[v_n]\)</span>. It turns out that the mod <span class="math inline">\(p\)</span> cohomology of <span class="math inline">\(k(n)\)</span> is the induced module <span class="math inline">\(\A/(Q_n)\cong \A\otimes_{E(Q_n)} \FF_p\)</span>. Because <span class="math inline">\(\A\)</span> is free over the sub-Hopf algebra over the subalgebra <span class="math inline">\(E(Q_n)\)</span>, a change-of-rings isomorphism identifies the <span class="math inline">\(E_2\)</span>-page of the Adams spectral sequence for <span class="math inline">\(k(n)\)</span> with <span class="math inline">\(\operatorname{Ext}_{E(Q_n)}^{*,*}(\mathbb{F}_p, \mathbb{F}_p) \cong \mathbb{F}_p[v_n]\)</span>. Since every non-zero class on this <span class="math inline">\(E_2\)</span>-page sits in an even stem while every differential <span class="math inline">\(d_r\)</span> (<span class="math inline">\(r \ge 2\)</span>) shifts the stem by <span class="math inline">\(-1\)</span>, all higher differentials vanish and the spectral sequence collapses at <span class="math inline">\(E_2\)</span>:</p>
 <p><span class="math display">\[
-E_2^{*,*} = \Ext_{\mathcal{A}}^{*,*}(\mathcal{A} \otimes_{E(Q_n)} \mathbb{F}_p, \mathbb{F}_p) \cong \Ext_{E(Q_n)}^{*,*}(\mathbb{F}_p, \mathbb{F}_p) \cong \mathbb{F}_p[v_n]
+k(n)_*=E_{\infty}^{*,*}=E_2^{*,*} = \Ext_{\mathcal{A}}^{*,*}(\mathcal{A} \otimes_{E(Q_n)} \mathbb{F}_p, \mathbb{F}_p) \cong \Ext_{E(Q_n)}^{*,*}(\mathbb{F}_p, \mathbb{F}_p) \cong \mathbb{F}_p[v_n]
 \]</span></p>
 <p>Thus, we have a way to relate the ASS with Morava K-theory. We will use this again later when constructing an actual <span class="math inline">\(v_n\)</span>-map.</p>
 </section>
@@ -489,7 +506,34 @@ E_2^{*,*} = \Ext_{\mathcal{A}}^{*,*}(\mathcal{A} \otimes_{E(Q_n)} \mathbb{F}_p, 
 <li><p><span class="math inline">\(H^*(Y)\)</span> and <span class="math inline">\(K(n)^*(Y)\)</span> have the same rank (as <span class="math inline">\(\FF_p\)</span> vector spaces).</p></li>
 </ol>
 </div>
-<p>Coming back to the AHSS,</p>
+<p>Using the AHSS, one can deduce 2. from 3. due to the fact that any nontrivial differentials (in particular <span class="math inline">\(Q_n\)</span>) would necessarily reduce rank, so the fact that both have the same rank means the spectral sequence collapses at the <span class="math inline">\(E_2\)</span> page. We can see that, as one would expect, strongly type <span class="math inline">\(n\)</span> implies type <span class="math inline">\(n\)</span> in the regular sense since 1. is saying that <span class="math inline">\(K(m)_*(Y)=0\)</span> just because taking homology with respect to the operator <span class="math inline">\(Q_m\)</span> is going to kill everything in the AHSS. On the other hand, 3. says that <span class="math inline">\(K(n)_*(Y)\)</span> is nontrivial, as long as we assume that <span class="math inline">\(Y\)</span> is not contractible (so that <span class="math inline">\(H^*(Y)\)</span> isn’t zero). Using this definition instead will make computations of <span class="math inline">\(\Ext\)</span> groups much easier as we will see.</p>
+<p>One thing that tripped me up when I was reading this was that while this strongly type <span class="math inline">\(n\)</span> stuff is great, it only applies to <span class="math inline">\(Y\)</span>, and we’re actually interested in Adams-type computations of <span class="math inline">\(R=DY\wedge Y\)</span>. I’ll revisit this more down the line when I get into the weeds of some of the computations.</p>
+</section>
+</section>
+<section id="computations" class="level1">
+<h1>Computations</h1>
+<p>The computations that Ravenel gets into after making the strongly type <span class="math inline">\(n\)</span> definition are quite complicated in my opinion. I thought they were cool and important to at the very least conceptually understand, but due to their technicality and the length of this post already, I’ll just give a brief overview of the strategy here and then get into the details in a separate post.</p>
+<p>Having defined strongly type <span class="math inline">\(n\)</span> spectra, the next step is to prove the theorem below.</p>
+<div id="thm-strong-vn-map" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 3</strong></span> <strong>&nbsp;</strong></p>
+<p>Let <span class="math inline">\(Y\)</span> be a finite spectrum that is strongly type <span class="math inline">\(n\)</span>. Then <span class="math inline">\(Y\)</span> admits a <span class="math inline">\(v_n\)</span>-map.</p>
+</div>
+<p>This step is where the meat of the computations lies. Strongly type <span class="math inline">\(n\)</span> is based in ordinary cohomology, and allows us to naturally make computations with the ASS. Additionally, it places serious restrictions on the <span class="math inline">\(A\)</span>-module structure of <span class="math inline">\(Y\)</span> and <span class="math inline">\(R=DY\wedge Y\)</span>. Explicitly, we get a vanishing criteria on the Adams Ext groups of <span class="math inline">\(R\)</span> as well as a way to approximate the calculations of <span class="math inline">\(\Ext_{\A}\)</span> by <span class="math inline">\(\Ext_{\A_N}\)</span>, where <span class="math inline">\(\A_N\)</span> is a much simpler Hopf algebra. After examining some big diagrams and a few key lemmas, one produces a <span class="math inline">\(v_n\)</span>-map on <span class="math inline">\(Y\)</span>.</p>
+<p>This is great news, but strongly type <span class="math inline">\(n\)</span> turns out to be a severely restrictive criteria for a given spectra, and it’s hard to find a concrete example. The real difficulties arise in part 1. of the definition of strongly type <span class="math inline">\(n\)</span>. Recall that we need a concrete example to ensure that the defintion isn’t vacuous. To resolve this, we define the following weaker notion.</p>
+<div id="def-partially-type-n" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 3</strong></span> <strong>(Partially type <span class="math inline">\(n\)</span>)</strong></p>
+<p>A finite <span class="math inline">\(p\)</span>-local spectrum <span class="math inline">\(X\)</span> is partially type <span class="math inline">\(n\)</span> if it satisfies conditions 2. and 3. of the strongly type <span class="math inline">\(n\)</span> defintion, and each <span class="math inline">\(Q_i\)</span> and <span class="math inline">\(P^0_t\)</span> for <span class="math inline">\(i&lt;n\)</span> and <span class="math inline">\(t\le n\)</span> act nontrivially on <span class="math inline">\(H^*(X)\)</span>.</p>
+</div>
+<p>An example of this (and the only example that we really need) is the cofiber of the inclusion map <span class="math inline">\(B^2\rightarrow B^{2p^n}\)</span>, where <span class="math inline">\(B=B\FF_p\)</span> is the classifying space of <span class="math inline">\(\FF_p\)</span> (viewed as the cyclic group of order <span class="math inline">\(p\)</span>).</p>
+<p>Then, we use something called the Smith construction, which allows us to take any partially type <span class="math inline">\(n\)</span> spectrum and upgrade it to a strongly type <span class="math inline">\(n\)</span> spectrum, which I’ll say a bit (but not much) about in the appendix post. This completes the proof.</p>
+</section>
+<section id="conclusion" class="level1">
+<h1>Conclusion</h1>
+<p>In my opinion it’s pretty easy to get lost in the weeds in this proof because a lot is going on, so here’s a clearer outline of the important part of the proof (showing that we can produce a <span class="math inline">\(v_n\)</span>-map for a type <span class="math inline">\(n\)</span> spectrum <span class="math inline">\(Y\)</span>):</p>
+<p>The natural way to study periodic self-maps is through their adjoints, which are elements of homotopy groups of ring spectra. The main tool for computing such homotopy groups is the ASS, and defining strongly type <span class="math inline">\(n\)</span> bridges the chromatic nature of type <span class="math inline">\(n\)</span> living in Morava K-theory with the concrete computations that we know how to do using the theory of <span class="math inline">\(\A\)</span>-modules. If <span class="math inline">\(Y\)</span> is strongly type <span class="math inline">\(n\)</span> then we can obtain a <span class="math inline">\(v_n\)</span>-map, but we need a concrete example such a spectrum for this to complete the proof. This is hard to do, so we weaken the defintion to partially type <span class="math inline">\(n\)</span> for which we can easily produce an example. Then, we just need a way to upgrade from partial to strong, which is provided by the Smith construction. Since strongly type <span class="math inline">\(n\)</span> implies type <span class="math inline">\(n\)</span> and we have produced a <span class="math inline">\(v_n\)</span>-map for strongly type <span class="math inline">\(n\)</span>, we are done and the proof is complete.</p>
+<section id="final-thoughts" class="level2">
+<h2 class="anchored" data-anchor-id="final-thoughts">Final thoughts</h2>
+<p>This chapter was <em>hard</em> I won’t lie. I had the most trouble with understanding the bridge between Margolis homology and Morava K-theory via the AHSS as well as the computations that I didn’t discuss here. Additionally, actually understanding the logic of the proof was rough and I had to spend some time piecing everything together and understanding the logical dependence of the pieces. Despite the long ride on the struggle bus, I believe I have come out on top. I feel like I understand the details of the proof and how the concepts fit together. I learned a lot from reading through this chapter and it was honestly fun, even when I was frustrated because I couldn’t understand something. I’m sure some parts of my write-up aren’t exactly correct, but hopefully overall it’s acceptable by somebody with authority. Regardless, we persevere——chapter 7, here I come.</p>
 
 
 </section>
