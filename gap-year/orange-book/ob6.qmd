@@ -1,6 +1,6 @@
 ---
 title: "Chapter 6: The Periodicity Theorem"
-date: 2026-12-6
+date: 2026-12-10
 ---
 
 As the title suggests, this chapter (and post) will deal with the periodicity theorem and its proof. To remind ourselves, the theorem statement goes like this:
@@ -205,7 +205,7 @@ A finite $p$-local spectrum $X$ is partially type $n$ if it satisfies conditions
 
 An example of this (and the only example that we really need) is the cofiber of the inclusion map $B^2\rightarrow B^{2p^n}$, where $B=B\FF_p$ is the classifying space of $\FF_p$ (viewed as the cyclic group of order $p$).
 
-Then, we use something called the Smith construction, which allows us to take any partially type $n$ spectrum and upgrade it to a strongly type $n$ spectrum, which I'll say a bit (but not much) about in the appendix post.
+Then, we use something called the Smith construction, which allows us to take any partially type $n$ spectrum and upgrade it to a strongly type $n$ spectrum, which I'll say a bit (but not much) about in the appendix post. This completes the proof.
 
 # Conclusion
 
