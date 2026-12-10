@@ -104,6 +104,7 @@ A $p$-local finite complex $X$ has **type** $n$ if $n$ is the smallest integer s
 Let $X$ and $Y$ be $p$-local finite CW complexes of type $n$ where $n<\infty$.
 
 1. There is a self map $f:\Sig^{d+i}\longrightarrow \Sig^i X$ for some $i\geq 0$ such that $K(n)_*(f)$ is an isomorphism and $K(m)_*(f)$ is trivial for $m>n$. We will call such a map $f$ a *$v_n$-map*. When $n=0$ then $d=0$. When $n>0$, $d$ is a multiple of $2(p^n-1)$. 
+
 2. Suppose $h:X\longrightarrow$ is a continuous map and assume both spaces have been suspended sufficiently to be the target of a $v_n$-map. Let $g:\Sig^e Y \longrightarrow Y$ be a self-map as above. Then there are positive integers $i$ and $j$ with $di=ej$ such that the following diagram commutes up to homotopy.
 
 ![](/images/pdcty-diag.png){width="70%" fig-align="center"}
