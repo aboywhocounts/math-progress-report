@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-0fd88804f52aeb7320e321913e877205.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-7c90cb4ef5a8cff29753854e98081e96.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -278,7 +278,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../gap-year/orange-book/ob6-appendix.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 6: The Periodicity Theorem: Computational Appendix</span></a>
+ <span class="menu-text">Chapter 6: The Periodicity Theorem (Appendix)</span></a>
   </div>
 </li>
       </ul>
@@ -437,7 +437,7 @@ F_n(e^2x^{p^2},F_n(x,e_1x^{p}))
 <p>As for its cohomology, computations of homotopy groups in classical homotopy theory involved the Adams spectral sequence, which involved a lot of computations of Ext over the Steenrod algebra <span class="math inline">\(\mathcal{A}\)</span>. These Ext groups can be interpreted as the cohomology of the Steenrod algebra. Eventually we’ll need to compute <span class="math inline">\(K(n)_*(X)\)</span> for spaces/spectra, and to do this we’ll need information about the cohomology of <span class="math inline">\(S_n\)</span> with various coefficients.</p>
 <p>Clearly, <span class="math inline">\(S_n\)</span> is quite complicated, Ravenel writes that it’s profinite and is describable as a “<span class="math inline">\(p\)</span>-adic Lie group”. Therefore, the nuances of the calculations won’t be touched on. The cohomological calculations are made using “continuous mod <span class="math inline">\(p\)</span> cohomology”, but I confess I don’t really understand what that means. The full picture is described in Chapter 6 of the Green Book.</p>
 <div id="thm-Sn-coh" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Theorem 1</strong></span> <strong>&nbsp;</strong></p>
 <ol type="1">
 <li><p><span class="math inline">\(H^*(S_n)\)</span> is finitely generated as an algebra.</p></li>
 <li><p>If <span class="math inline">\(n\)</span> is not divisible by <span class="math inline">\(p-1\)</span>, then <span class="math inline">\(H^i(S_n) = 0\)</span> for <span class="math inline">\(i &gt; n^2\)</span>, and for <span class="math inline">\(0 \leq i \leq n^2\)</span>, <span class="math display">\[H^i(S_n) = H^{n^2-i}(S_n),\]</span></p>
@@ -447,7 +447,8 @@ F_n(e^2x^{p^2},F_n(x,e_1x^{p}))
 </div>
 <p>Part 1 helps us with the computational complexity of the cohomology of <span class="math inline">\(S_n\)</span>, and part 2 tells us that when <span class="math inline">\(S_n\)</span> is torsion-free (<span class="math inline">\(S_n\)</span> has no elements of finite order prime to <span class="math inline">\(p\)</span>, since it’s a pro-<span class="math inline">\(p\)</span>-group, i.e.&nbsp;a projective limit of finite <span class="math inline">\(p\)</span>-groups), its cohomology groups have nice symmetry and there is a nice bound on how complicated they get.</p>
 <div id="thm-Sn-torsion" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2</strong></span> All finite abelian subgroups of <span class="math inline">\(S_n\)</span> are cyclic. <span class="math inline">\(S_n\)</span> contains an element of order <span class="math inline">\(p^{i+1}\)</span> if and only if <span class="math inline">\(n\)</span> is divisible by <span class="math inline">\((p-1)p^i\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 2</strong></span> <strong>&nbsp;</strong></p>
+<p>All finite abelian subgroups of <span class="math inline">\(S_n\)</span> are cyclic. <span class="math inline">\(S_n\)</span> contains an element of order <span class="math inline">\(p^{i+1}\)</span> if and only if <span class="math inline">\(n\)</span> is divisible by <span class="math inline">\((p-1)p^i\)</span>.</p>
 </div>
 <p>The second part of this theorem underlies the cohomological results of the previous one. I’m sure there is much more to be said about these results, but conclusions besides the ones I’ve already stated are beyond me. They are clearly very important when computations need to be made, so I’ll probably revisit them at a later point.</p>
 </section>

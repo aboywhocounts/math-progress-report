@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-0fd88804f52aeb7320e321913e877205.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-7c90cb4ef5a8cff29753854e98081e96.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -278,7 +278,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../gap-year/orange-book/ob6-appendix.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 6: The Periodicity Theorem: Computational Appendix</span></a>
+ <span class="menu-text">Chapter 6: The Periodicity Theorem (Appendix)</span></a>
   </div>
 </li>
       </ul>
@@ -375,7 +375,8 @@ X \xrightarrow{f} Y \xrightarrow{i} C_f \xrightarrow{j} \Sigma X \xrightarrow{\S
 </div>
 <p>Using this sequence, we obtain three fundamental long exact sequences in homotopy.</p>
 <div id="prp-cofib-pt2" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 1</strong></span> Let <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> be path-connected CW complexes.</p>
+<p><span class="theorem-title"><strong>Proposition 1</strong></span> <strong>&nbsp;</strong></p>
+<p>Let <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> be path-connected CW complexes.</p>
 <ol type="1">
 <li>For any space <span class="math inline">\(Z\)</span>, the cofiber sequence above induces a long exact sequence <span class="math display">\[
 [X,Z] \xleftarrow{f^*} [Y,Z] \xleftarrow{i^*} [C_f,Z] \xleftarrow{j^*} [\Sig X, Z] \xleftarrow{\Sig f} \cdots
@@ -395,7 +396,8 @@ X \xrightarrow{f} Y \xrightarrow{i} C_f \xrightarrow{j} \Sigma X \xrightarrow{\S
 <p>I’ll note that the assumptions that we see in the above proposition are in place are due to the restrictions of the homotopy category of spaces. If we were working over spectra instead, we’d get long exact sequences of abelian groups that extend infinitely in both directions for (1) and (3).</p>
 <p>From these induced long exact sequences (LES), we have the following corollary.</p>
 <div id="cor-cofib-type" class="theorem corollary">
-<p><span class="theorem-title"><strong>Corollary 1</strong></span> Suppose <span class="math inline">\(X\)</span> is a <span class="math inline">\(p\)</span>-local finite CW complex of type <span class="math inline">\(n\)</span> for <span class="math inline">\(n\)</span> finite. Then, the cofiber of the <span class="math inline">\(v_n\)</span> self-map from the periodicity theorem has type <span class="math inline">\(n+1\)</span>.</p>
+<p><span class="theorem-title"><strong>Corollary 1</strong></span> <strong>&nbsp;</strong></p>
+<p>Suppose <span class="math inline">\(X\)</span> is a <span class="math inline">\(p\)</span>-local finite CW complex of type <span class="math inline">\(n\)</span> for <span class="math inline">\(n\)</span> finite. Then, the cofiber of the <span class="math inline">\(v_n\)</span> self-map from the periodicity theorem has type <span class="math inline">\(n+1\)</span>.</p>
 </div>
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>We first assume <span class="math inline">\(X\)</span> has been sufficienty suspended to be the target of a <span class="math inline">\(v_n\)</span> map <span class="math inline">\(f\)</span>, and we let <span class="math inline">\(W\)</span> be the cofiber. Using <a href="#prp-cofib-pt2" class="quarto-xref">Proposition&nbsp;1</a>, we consider the following LES: <span class="math display">\[
@@ -476,7 +478,7 @@ f_2:\Sigma^{d_2} W(2)\rightarrow W(2)
 <p>At the <span class="math inline">\(n^{\text{th}}\)</span> stage, we have an extension <span class="math inline">\(g_n\)</span> of the original map <span class="math inline">\(g\)</span> to the complex <span class="math inline">\(W(n)\)</span> of type <span class="math inline">\(n\)</span> equipped with a periodic self-map <span class="math inline">\(f_n\)</span>. If <span class="math inline">\(g_n\)</span> is not stably annihilated by an iterate of <span class="math inline">\(f_n\)</span>, then the process stops and <span class="math inline">\(g_n\)</span> has nontrivial image in <span class="math inline">\(v_n^{-1}[W(n),Y]_*^S\)</span>. If g_n is stably annihilated by some iterate of <span class="math inline">\(f_n\)</span>, then we move to the <span class="math inline">\((n+1)^{\text{th}}\)</span> stage.</p>
 <p>We make the folowing natural definition:</p>
 <div id="def-vn-torsion" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2</strong></span> <strong><span class="math inline">\(v_n\)</span>-torsion</strong></p>
+<p><span class="theorem-title"><strong>Definition 2</strong></span> <strong>(<span class="math inline">\(v_n\)</span>-torsion)</strong></p>
 <p>If an element <span class="math inline">\(y\in\pi_*^S(Y)\)</span> extends to a complex <span class="math inline">\(W(n)\)</span> of type <span class="math inline">\(n\)</span>, then <span class="math inline">\(y\)</span> is <strong><span class="math inline">\(v_{n-1}\)</span>-torsion</strong>. If, in addition <span class="math inline">\(y\)</span> does not extend to a complex of type <span class="math inline">\(n+1\)</span>, it is <strong><span class="math inline">\(v_n\)</span>-periodic</strong>. The chromatic filtration of <span class="math inline">\(\pi_*^S(Y)\)</span> is a decreasing family of subgroups consisting of <span class="math inline">\(v_n\)</span>-torsion elements for various <span class="math inline">\(n\geq 0\)</span>.</p>
 </div>
 <p>I’ll note that the procedure used above is different than what was used with the <span class="math inline">\(\a_t\)</span>,<span class="math inline">\(\beta_t\)</span>, and <span class="math inline">\(\gamma_t\)</span> families earlier. For example, if <span class="math inline">\(p\)</span> is odd and we take the map <span class="math inline">\(\alpha_1 \in \pi_{2p-3}^S\)</span> represented by the map <span class="math inline">\(\alpha_1:S^{m+2p-3}\rightarrow S^m\)</span>, then <span class="math inline">\(\alpha_1\)</span> has order <span class="math inline">\(p\)</span>, due to the construction from earlier. Thus, this map will extend to a map <span class="math inline">\(\widetilde{\alpha_1}:V(0)_{m+2p-3}\rightarrow S^m\)</span>. It turns out that no iterate of <span class="math inline">\(\alpha\)</span> composed with <span class="math inline">\(\alpha_1\)</span> is nullhomotopic, meaning that <span class="math inline">\(\alpha_1\)</span> is <span class="math inline">\(v_1\)</span>-periodic by the definition that was just made. The composite <span class="math display">\[
