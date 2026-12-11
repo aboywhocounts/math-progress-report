@@ -10,9 +10,9 @@ As the title suggests, this chapter deals with the periodicity theorem and its p
 
 Let $X$ and $Y$ be $p$-local finite spectra of type $n$ where $n<\infty$.
 
-1. There is a self-map $f:\Sigma^{d}\longrightarrow X$ for some $i\geq 0$ such that $K(n)_*(f)$ is an isomorphism and $K(m)_*(f)$ is trivial for $m>n$. Such a map $f$ is called a *$v_n$-map*. 
+1. There is a self-map $f:\Sigma^{d} X\longrightarrow X$ for some $i\geq 0$ such that $K(n)_*(f)$ is an isomorphism and $K(m)_*(f)$ is trivial for $m>n$. Such a map $f$ is called a *$v_n$-map*. 
 
-2. Suppose $h:X\longrightarrow$ is a of spectra and that $f:\Sigma^{d}\longrightarrow X$ and $g:\Sigma^e Y \rightarrow Y$ are $v_n$-maps of $X$ and $Y$, respectively. Then there are positive integers $i$ and $j$ with $di=ej$ such that the following diagram commutes up to homotopy.
+2. Suppose $h:X\longrightarrow Y$ is a map of spectra and that $f:\Sigma^{d} X \longrightarrow X$ and $g:\Sigma^e Y \longrightarrow Y$ are $v_n$-maps of $X$ and $Y$, respectively. Then there are positive integers $i$ and $j$ with $di=ej$ such that the following diagram commutes up to homotopy.
 
 ![](/images/pdcty-diag2.png){width="60%" fig-align="center"}
 
@@ -25,11 +25,11 @@ To prove the periodicity theorem, we will consider the collection of $p$-local f
 
 Going back to the algebra of $\mathbf{C \Gamma}_{(p)}$-modules, letting $M$ denote the ($p$-local) complex bordism homology $MU_*(X)$ of a spectrum $X$ if $v_{n-1}^{-1} M\neq0$, meaning that there is at least one homology class that $v_{n-1}$ acts non-nilpotently on, then $X$ cannot admit a $v_n$-map. Translating this, we have that $\mathbf{V}_n\subset \mathbf{F}_{p,n}$, since $v_{n-1}^{-1}MU_*$ vanishes if and only if $K(n-1)_*$ does.
 
-Now $\mathbf{V}_n$ is actually a full subcategory of $\mathbf{FH}_{(p)}$ since we aren't imposing any requirements on maps, so restricting to these special spectra doesn't throw away any maps. The first part of the proof will be showing that $\mathbf{V}_n$ is thick. Based on the above discussion, this implies that either $\mathbf{V}_n=\mathbf{F}_{p,n}$ or $\mathbf{V}_n=\mathbf{F}_{p,n+1}$ by the TST, and we will show that $\mathbf{F}_{p,n}\subset \mathbf{V}_n$ to prove the former equality. The second statement of the perioidicity theorem related to the uniqueness of $v_n$-maps will follow from showing that $\mathbf{V}_n$ is thick which will be proved first. The statement about existence is much harder and its own proof outline which I'll get to after the thickness assertion.
+Now $\mathbf{V}_n$ is actually a full subcategory of $\mathbf{FH}_{(p)}$ since we aren't imposing any requirements on maps, so restricting to these special spectra doesn't throw away any maps. The first part of the proof will be showing that $\mathbf{V}_n$ is thick. Based on the above discussion, this implies that either $\mathbf{V}_n=\mathbf{F}_{p,n}$ or $\mathbf{V}_n=\mathbf{F}_{p,n+1}$ by the TST, and we will show that $\mathbf{F}_{p,n}\subset \mathbf{V}_n$ to prove the former equality. The second statement of the periodicity theorem related to the uniqueness of $v_n$-maps will follow from showing that $\mathbf{V}_n$ is thick which will be proved first. The statement about existence is much harder and its own proof outline which I'll get to after the thickness assertion.
 
 # The thickness of $\mathbf{V}_n$
 
-Going forward all spectra will be assumed to be $p$-local for a fixed prime $p$ and finite. For a spectrum $X$, let $R=DX\wedge X$. From the last chapter we know that $R$ is a ring spectrum with unit map $e:S^0\rightarrow R$ induced by the identity map on $X$. One of the core ideas in this proof is that we can study a $v_n$-map $f:\Sigma^d X\rightarrow X$ by studying its adjoint $\hat{f}:S^d\rightarrow DX\wedge X$. This is an element of $\pi_d(R)$. The proof that $\mathbf{V}_n$ is thick will rely on the 4 following lemmas:
+Going forward all spectra will be assumed to be $p$-local for a fixed prime $p$ and finite. For a spectrum $X$, let $R=DX\wedge X$. From the last chapter we know that $R$ is a ring spectrum with unit map $e:S^0\longrightarrow R$ induced by the identity map on $X$. One of the core ideas in this proof is that we can study a $v_n$-map $f:\Sigma^d X\longrightarrow X$ by studying its adjoint $\hat{f}:S^d\longrightarrow DX\wedge X$. This is an element of $\pi_d(R)$. The proof that $\mathbf{V}_n$ is thick will rely on the 4 following lemmas:
 
 :::{#lem-ob6.1}
 **&nbsp;**
@@ -37,7 +37,7 @@ Going forward all spectra will be assumed to be $p$-local for a fixed prime $p$ 
 If $f$ is a $v_n$-map then there exists an integer $i>0$ such that the induced map 
 
 $$
-K(n)_*(f^i):K(n)_*(X)\rightarrow K(n)_*(X)
+K(n)_*(f^i):K(n)_*(X)\longrightarrow K(n)_*(X)
 $$
 
 is equivalent to multiplication by some power of $v_n$.
@@ -69,18 +69,18 @@ Note that this last lemma is the second statement of the periodicity theorem, as
 :::{#thm-thickness}
 **($\mathbf{V}_n$ thickness)**
 
-The full subcategory $\mathbf{V}_n\in\mathbf{FH}_{(p)}$ is thick. 
+The full subcategory $\mathbf{V}_n\subset\mathbf{FH}_{(p)}$ is thick. 
 :::
 
 :::{.proof}
 
-We need to show that $\mathbf{V}_n$ is closed under cofibrations and retracts. Let's start with retracts. Suppose $X\vee Y$ admits a $v_n$-map $f:\Sigma^d (X\vee Y)\rightarrow X\vee Y$. By @lem-ob6.2, $\hat{f}^i$ is central in $\pi_*(R)$ for some $i$ (here $R=D(X\vee Y)\wedge X\vee Y$). This means that its adjoint $f^i$ commutes with all self-maps of $X\vee Y$. In particular if $\rho$ is the composite self-map
+We need to show that $\mathbf{V}_n$ is closed under cofibrations and retracts. Let's start with retracts. Suppose $X\vee Y$ admits a $v_n$-map $f:\Sigma^d (X\vee Y)\longrightarrow X\vee Y$. By @lem-ob6.2, $\hat{f}^i$ is central in $\pi_*(R)$ for some $i$ (here $R=D(X\vee Y)\wedge X\vee Y$). This means that its adjoint $f^i$ commutes with all self-maps of $X\vee Y$. In particular if $\rho$ is the composite self-map
 
 $$
 \rho: X \vee Y \xrightarrow{r} X \xrightarrow{i} X \vee Y
 $$
 
-of the retraction and inclusion of $X$, we have that $f^i\rho=\Sigma^{di} \rho f^i$. Since $f^i$ will still be a $v_n$-map, we can abuse the notation slightly and denote $f^i$ by $f$. Let's now consider the composition
+of the retraction and inclusion of $X$, we have that $\rho \circ f^i \simeq f^i \circ \Sigma^{di} \rho$. Since $f^i$ will still be a $v_n$-map, we can abuse the notation slightly and denote $f^i$ by $f$. Let's now consider the composition
 
 $$
 \Sigma^d X\xrightarrow{\Sigma^d i} \Sigma^d(X\vee Y) \xrightarrow{f} X\vee Y\xrightarrow{r} X
@@ -89,7 +89,7 @@ $$
 which we'll call $g$. Since $K(n)_*$ is a homology theory, $K(n)_*(f)$ splits over the wedge sum and looking at $K(n)_*(g)$, this will be an isomorphism on $K(n)_*(X)$ because $f$ is a $v_n$-map and that commutes with the splitting of $X\vee Y$. The fact that $K(m)_*(g)$ is the trivial map follows in a similar but easier way, and thus we see that $g$ is a $v_n$-map on $X$, so $\mathbf{V}_n$ is closed under retractions.
 
 
-For cofibrations, suppose that $X$ and $Y$ are two spectra with $v_n$-maps $f$ and $g$ and that we have a map $h:X\rightarrow Y$. We must show that $C_h$ admits a $v_n$-map. By @lem-ob6.4 we can replace $f$ and $g$ by suitable powers to have $hf\simeq gh$. Using this, we can complete the following diagram with the map $\ell$.
+For cofibrations, suppose that $X$ and $Y$ are two spectra with $v_n$-maps $f$ and $g$ and that we have a map $h:X\longrightarrow Y$. We must show that $C_h$ admits a $v_n$-map. By @lem-ob6.4 we can replace $f$ and $g$ by suitable powers to have $hf\simeq gh$. Using this, we can complete the following diagram with the map $\ell$.
 
 ![](/images/thickness-diag1.png){width="70%" fig-align="center"}
 
@@ -99,12 +99,12 @@ We still need that $K(m)_*(\ell)=0$ for $m\neq n$, which actually doesn't follow
 
 ![](/images/thickness-diag2.png){width="70%" fig-align="center"}
 
-One can perform a quick diagram chase to verify that $K(m)_*(\ell^2)=\ell^2_*$ is the zero map, so that $\ell^2$ is the desired $v_n$-map on $C_h$. This completes the proof of thickness because in the stable homotopy category we can always extend the cofiber sequence $X\xrightarrow{f} Y\rightarrow C_f$ infinitely in both directions, and so if we are given that two out of the three spaces in the original sequence are in $\mathbf{V}_n$, then the other will be as well.
+One can perform a quick diagram chase to verify that $K(m)_*(\ell^2)=\ell^2_*$ is the zero map, so that $\ell^2$ is the desired $v_n$-map on $C_h$. This completes the proof of thickness because in the stable homotopy category we can always extend the cofiber sequence $X\xrightarrow{f} Y\longrightarrow C_f$ infinitely in both directions, and so if we are given that two out of the three spaces in the original sequence are in $\mathbf{V}_n$, then the other will be as well.
 :::
 
 # The Adams spectral sequence and Margolis homology
 
-Ok! So we have that $\mathbf{V}_n$ is a thick subcategory of $\mathbf{FH}_{(p)}$. As above, we need to show that $\mathbf{F}_{p,n}$ is contained in $\mathbf{V}_n$, which amounts to producing a $v_n$-map on an arbitrary spectrum $Y$ of type $n$. While this may or may not sound easy, it's actually quite difficult. Earlier I mentioned that we can study a  $v_n$-map $f:\Sigma^d Y\rightarrow Y$ via its adjoint $\hat{f}\in \pi_d(R)$. Where $R=DY\wedge Y$. The primary machine for computing homotopy groups is the Adams Spectral Sequence (ASS), which is a pretty complicated tool, and when used to compute the ($p$-componenet of the) homotopy groups of a spectrum $Y$, it relies on the (mod $p$) cohomology of $Y$ considered as an $\A$-module, where $\A$ is the (mod $p$) Steenrod algebra.
+Ok! So we have that $\mathbf{V}_n$ is a thick subcategory of $\mathbf{FH}_{(p)}$. As above, we need to show that $\mathbf{F}_{p,n}$ is contained in $\mathbf{V}_n$, which amounts to producing a $v_n$-map on an arbitrary spectrum $Y$ of type $n$. While this may or may not sound easy, it's actually quite difficult. Earlier I mentioned that we can study a  $v_n$-map $f:\Sigma^d Y\longrightarrow Y$ via its adjoint $\hat{f}\in \pi_d(R)$. Where $R=DY\wedge Y$. The primary machine for computing homotopy groups is the Adams Spectral Sequence (ASS), which is a pretty complicated tool, and when used to compute the ($p$-componenet of the) homotopy groups of a spectrum $Y$, it relies on the (mod $p$) cohomology of $Y$ considered as an $\A$-module, where $\A$ is the (mod $p$) Steenrod algebra.
 
 Explicitly, the $E_2$ page of this spectral sequence is given by
 
@@ -134,7 +134,7 @@ $$
 
 The only primitives for odd primes are $\tau_0$ and $\xi_1^{p^i}$ which correspond to the Bockstein $\beta$ and the reduced $p$-powers $P^{p^i}$.
 
-Let $P_t^s\in \A$ denote the element dual to $\xi^{p^t}_s" class="math display" style="text-align: center; position: relative;"> with respect to the monomial basis of $\A_*$ for $t>s\geq 0$. For $p$ odd, let $Q_i\in \A$ denote the element dual to $\tau_i$ with respect to the monomial basis of $\A_*$. When $p=2$, let $Q_i=P^0_{i+1}$. These elements satisfy $(P^s_t)^p$ and $(Q_i)^2$. We will use these operators to construct chain complexes for an $\A$-module $M$. Clearly $Q_i$ is already a boundary operator. For $P_t^s$ when $p$ is odd, we define two isomorphic copies of $M$, $M_+$ and $M_-$. For $(m_+,m_-)\in M_+\oplus M_-$, define $d(m_+)=(P_t^s m)_-$ and $d(m_-)=((P^s_t)^{p-1}m)_+$. This will produce a chain complex on $M_+\oplus M_-$. This leads us to the following definition.
+Let $P_t^s\in \A$ denote the element dual to $\xi^{p^t}_s$ with respect to the monomial basis of $\A_*$ for $t>s \geq 0$. For $p$ odd, let $Q_i\in \A$ denote the element dual to $\tau_i$ with respect to the monomial basis of $\A_*$. When $p=2$, let $Q_i=P^0_{i+1}$. These elements satisfy $(P^s_t)^p=0$ and $(Q_i)^2=0$. We will use these operators to construct chain complexes for an $\A$-module $M$. Clearly $Q_i$ is already a boundary operator. For $P_t^s$ when $p$ is odd, we define two isomorphic copies of $M$, $M_+$ and $M_-$. For $(m_+,m_-)\in M_+\oplus M_-$, define $d(m_+)=(P_t^s m)_-$ and $d(m_-)=((P^s_t)^{p-1}m)_+$. This will produce a chain complex on $M_+\oplus M_-$. This leads us to the following definition.
 
 :::{#def-Margolis}
 **(Margolis Homology)**
@@ -144,7 +144,7 @@ For an $\A$-module $M$, $H_*(M;Q_i)$ and $H_*(M,P^s_t)$ are the homology groups 
 
 We are also interested in the subalgebras generated by the $P_t^s$'s and $Q_i$'s, which are the truncated polynomial ring $\FF_p[T]/(T^p)$ and the exterior algebra $E(Q_i)$, respectively. With some extra steps that Ravenel (kinda) elaborates on, we have the following important result.
 
-:::{#prop-Margolis-freeness}
+:::{.proposition #Margolis-freeness}
 **&nbsp;**
 
 An $\A$-module $M$ is free over the subalgebra generated by $P^s_t$ with $s<t$ or one of the $Q_i$ if and only if the corresponding Margolis homology group is trivial. 
@@ -200,17 +200,17 @@ Having defined strongly type $n$ spectra, the next step is to prove the theorem 
 Let $Y$ be a finite spectrum that is strongly type $n$. Then $Y$ admits a $v_n$-map.
 :::
 
-This step is where the meat of the computations lies. Strongly type $n$ is based in ordinary cohomology, and allows us to naturally make computations with the ASS. Additionally, it places serious restrictions on the $A$-module structure of $Y$ and $R=DY\wedge Y$. Explicitly, we get a vanishing criteria on the Adams Ext groups of $R$ as well as a way to approximate the calculations of $\Ext_{\A}$ by $\Ext_{\A_N}$, where $\A_N$ is a much simpler Hopf algebra. After examining some big diagrams and a few key lemmas, one produces a $v_n$-map on $Y$. 
+This step is where the meat of the computations lies. Strongly type $n$ is based in ordinary cohomology, and allows us to naturally make computations with the ASS. Additionally, it places serious restrictions on the $A$-module structure of $Y$ and $R=DY\wedge Y$. Explicitly, we get a vanishing criterion on the Adams Ext groups of $R$ as well as a way to approximate the calculations of $\Ext_{\A}$ by $\Ext_{\A_N}$, where $\A_N$ is a much simpler Hopf algebra. After examining some big diagrams and a few key lemmas, one produces a $v_n$-map on $Y$. 
 
-This is great news, but strongly type $n$ turns out to be a severely restrictive criteria for a given spectra, and it's hard to find a concrete example. The real difficulties arise in part 1. of the definition of strongly type $n$. Recall that we need a concrete example to ensure that the defintion isn't vacuous. To resolve this, we define the following weaker notion.
+This is great news, but strongly type $n$ turns out to be a severely restrictive criterion for a given spectra, and it's hard to find a concrete example. The real difficulties arise in part 1. of the definition of strongly type $n$. Recall that we need a concrete example to ensure that the definition isn't vacuous. To resolve this, we define the following weaker notion.
 
 :::{#def-partially-type-n}
 **(Partially type $n$)**
 
-A finite $p$-local spectrum $X$ is partially type $n$ if it satisfies conditions 2. and 3. of the strongly type $n$ defintion, and each $Q_i$ and $P^0_t$ for $i<n$ and $t\le n$ act nontrivially on $H^*(X)$.
+A finite $p$-local spectrum $X$ is partially type $n$ if it satisfies conditions 2. and 3. of the strongly type $n$ definition, and each $Q_i$ and $P^0_t$ for $i<n$ and $t\le n$ act nontrivially on $H^*(X)$.
 :::
 
-An example of this (and the only example that we really need) is the cofiber of the inclusion map $B^2\rightarrow B^{2p^n}$, where $B=B\FF_p$ is the classifying space of $\FF_p$ (viewed as the cyclic group of order $p$).
+An example of this (and the only example that we really need) is the cofiber of the inclusion map $B^2\longrightarrow B^{2p^n}$, where $B=B\FF_p$ is the classifying space of $\FF_p$ (viewed as the cyclic group of order $p$).
 
 Then, we use something called the Smith construction, which allows us to take any partially type $n$ spectrum and upgrade it to a strongly type $n$ spectrum, which I'll say a bit (but not much) about in the appendix post. This completes the proof.
 
@@ -218,7 +218,7 @@ Then, we use something called the Smith construction, which allows us to take an
 
 In my opinion it's pretty easy to get lost in the weeds in this proof because a lot is going on, so here's a clearer outline of the important part of the proof (showing that we can produce a $v_n$-map for a type $n$ spectrum $Y$):
 
-The natural way to study periodic self-maps is through their adjoints, which are elements of homotopy groups of ring spectra. The main tool for computing such homotopy groups is the ASS, and defining strongly type $n$ bridges the chromatic nature of type $n$ living in Morava K-theory with the concrete computations that we know how to do using the theory of $\A$-modules. If $Y$ is strongly type $n$ then we can obtain a $v_n$-map, but we need a concrete example such a spectrum for this to complete the proof. This is hard to do, so we weaken the defintion to partially type $n$ for which we can easily produce an example. Then, we just need a way to upgrade from partial to strong, which is provided by the Smith construction. Since strongly type $n$ implies type $n$ and we have produced a $v_n$-map for strongly type $n$, we are done and the proof is complete.
+The natural way to study periodic self-maps is through their adjoints, which are elements of homotopy groups of ring spectra. The main tool for computing such homotopy groups is the ASS, and defining strongly type $n$ bridges the chromatic nature of type $n$ living in Morava K-theory with the concrete computations that we know how to do using the theory of $\A$-modules. If $Y$ is strongly type $n$ then we can obtain a $v_n$-map, but we need a concrete example of such a spectrum for this to complete the proof. This is hard to do, so we weaken the definition to partially type $n$ for which we can easily produce an example. Then, we just need a way to upgrade from partial to strong, which is provided by the Smith construction. Since strongly type $n$ implies type $n$ and we have produced a $v_n$-map for strongly type $n$, we are done and the proof is complete.
 
 ## Final thoughts
 

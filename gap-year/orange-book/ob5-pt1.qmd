@@ -88,6 +88,7 @@ Just as we can use the symmetric monoidal structure of $\Ab$ to contruct commuta
 Let's return to the smash product. For a spectrum $X$ and a map of spectra $f:X\rightarrow Y$, we define $X^{(k)}=\bigwedge^k X$ to be the $k$-fold smash product and $f^{(k)}:X^{(k)}\rightarrow Y^{(k)}$ is the evident map. 
 
 :::{#def-smash.nil}
+**&nbsp;**
 
 A map $f:X\rightarrow Y$ is **smash nilpotent** if $f^{(k)}$ is nullhomotopic for some $k$.
 :::
@@ -105,6 +106,7 @@ This is clearly rewriting the nilpotence theorem in a more natural way for spect
 An important corollary is the following:
 
 :::{#thm-nil.cor}
+**&nbsp;**
 
 Let $W$,$X$, and $Y$ all be $p$-local finite spectra and let $f:X\rightarrow Y$ be a map. Then the map $W\wedge f^{(k)}$ is nullhomotopic for $k$ sufficiently large if the induced map $K(n)_*(W\wedge f)$ is the trivial homomorphism for all $n\geq 0$.
 :::

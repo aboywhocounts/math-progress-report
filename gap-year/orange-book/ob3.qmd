@@ -48,6 +48,8 @@ Let $R$ be a commutative ring. A **formal group law** (FGL) over $R$ is a formal
 FGLs are invertible; the inverse of $F(x,y)$ is the FGL $i(x)$ such that $F(x,i(x))=0$
 
 :::{#ex-fgl}
+**&nbsp;**
+
 1. Additive FGL: $F(x,y)=x+y$. Its inverse is $i(x)=-x$.
 2. Multiplicative FGL: $F(x,y)=x+y+xy=(1+x)(1-y)-1$. Its inverse is $i(x)=\frac{-x}{1+x}$.
 :::
@@ -110,6 +112,8 @@ $$
 For example, if $F$ is the additive FGL, $[n](x)=nx$ and if $F$ is the multiplicative FGL, $[n](x)=(1+x)^n-1$. Of particular interest are the $p$-series. Operating in characteristic $p$, the leading term is always $ax^q$ where $q=p^h$. We make the following definition.
 
 :::{#def-height}
+**&nbsp;**
+
 Let $F(x,y)$ be a FGL over a ring $R$ in which the prime number $p$ is not a unit. If the $\mod p$ reduction of $[p](x)$ has the form 
 $$
 [p](x)=ax^{p^h} + \text{higher terms}
@@ -160,7 +164,9 @@ which is the result of tensoring away the frivolous generators. In another post 
 
 Using these theorems, we can prove some results that similar to results in chapter 1.
 
-:::{#cor}
+:::{.corollary}
+**&nbsp;**
+
 Suppose $M$ is a $p$-local module in $\mathbf{C \Gamma}$ (i.e. $M\otimes \ZZp\cong M$) and $x\in M$.
 1. If $x$ is annihilated by some power of $v_n$, then it is annihilated by some power of $v_{n-1}$. In other words, if $v_n^{-1} M=0$ (each element in $M$ is annihilated by some power of $v_n$), then $v_{n-1}^{-1} M=0$.
 :::
@@ -170,7 +176,9 @@ This statement is analogous to the statement about Morava K-theory, where we saw
 For the second part of 1., we know $M$ has a finite filtration with subquotients isomorphic to a suspension of $L/I_{p,m}$. If $m\leq n$, then $v_n\notin I_{p,m}$ and so $v_n$ will act freely on $M$, contradicting oour assumption that $v_n^{-1}M=0$. Thus, all $m$ must be greater or equal to $n+1$. In each of these layers, $v_{n-1}\in I_{p,m}$ and so if $x\in M$, say $x\in F_k M$, then $v_{n-1} x=0$ in $F_k/F_{k-1}M$ and so $v_{n-1}\in F_{k-1}M$. One then repeats this procedure $k-1$ more times and since the filtration is finite, this will terminate and thus $v_{n-1}^{-1} M=0$. 
 :::
 
-:::{#cor}
+:::{.corollary}
+**&nbsp;**
+
 2. If $x\neq 0$, then there is an $n$ such that $v_n^k x\neq 0$ for any $k$. So, if $M$ is nontrivial, then so is $v_n^{-1}$ for any sufficiently large $n$.
 :::
 This statement is analogous to the isomorphism $\overline{K(n)}_*(X)\cong K(n)_*\otimes \overline{H}_*(X;\ZZ/p)$ for a $p$-local finite complex $X$. Ravenel asserts that the functor $v_n^{-1}\overline{MU}_*(X)_{(p)}$ is a homology theory that vanishes on a finite $p$-local CW complex if and only if $\overline{K(n)}_*(X)$ and that you could replace one with the other in the statement of the periodicity theorem.
@@ -180,13 +188,17 @@ For any $M\in \mathbf{C \Gamma}$, the filtration that it admits via the Landwebe
 :::
 
 
-:::{#cor}
+:::{.corollary}
+**&nbsp;**
+
 3. If $v_{n-1}^{-1}M=0$ then there exists a positive integer $k$ such that multiplication by $v_n^k$ in $M$ commutes with action of $\Gamma$.
 :::
 
 If we replace the functor $\overline{K(n)_*}$ in the the periodicity theorem with the functor $v_n^{-1}\overline{MU}_{(p)*}$, (which is fine according to Ravenel, and this makes sense given the metaphor we're trying to understand), then we can see that this is an algebraic analogue of the periodicity theorem since the theorem is saying that for certain spaces ($p$-local, finite type) there is a topological self-map that induces multiplication by some power of $v_n$ on $\overline{K(n)}_*(X)$ that is an isomorphism. It isn't explicit in the theorem statement, but recall that the $d$ of the theorem is a multiple of $2p^n-1$ for $n>0$. Algebraically, this multiplication must intertwine with the inherent action of $\Gamma$ for it to be a valid isomorphism, and this is exactly what this part of the corollary is saying. The statement that follows is the converse of this.
 
-:::{#cor}
+:::{.corollary}
+**&nbsp;**
+
 4. Conversely, if $v_{n-1}^{-1}M=0$ is nontrivial, then there is no positive integer $k$ such that multiplication by $v_n^k$ in $M$ commutes with the action of $\Gamma$ on $x$.
 :::
 
@@ -195,7 +207,9 @@ If we trust that the two functors $\overline{K(n)_*}$ and $v_n^{-1}\overline{MU}
 
 Using this definition we can prove a final corollary of the Landweber filtration theorem.
 
-:::{#cor}
+:::{.corollary}
+**&nbsp;**
+
 For a $p$-local module $M\in \mathbf{C \Gamma}$, if $v_{n-1}^{-1}M$ is nontrivial, then $M$ does not admit a $v_n$-map.
 :::
 

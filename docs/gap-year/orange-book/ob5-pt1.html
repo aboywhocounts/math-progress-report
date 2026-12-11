@@ -272,6 +272,12 @@ window.Quarto = {
  <span class="menu-text">Chapter 6: The Periodicity Theorem</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../gap-year/orange-book/ob6-appendix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 6: The Periodicity Theorem (Appendix)</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -419,7 +425,8 @@ E^k(X)=[X,\Sigma^k E]=[\Sigma^{-k} X, E]=[X,E]_{-k}
 <p>Just as we can use the symmetric monoidal structure of <span class="math inline">\(\Ab\)</span> to contruct commutative algebraic objects such as rings and modules and do interesting things with them, we can construct analogous objects in <span class="math inline">\(\HoSp\)</span>. Precisely, if we have a spectrum <span class="math inline">\(E\)</span> together with a multiplication map <span class="math inline">\(E \wedge E \rightarrow E\)</span> and unit map <span class="math inline">\(\eta:S^0\rightarrow E\)</span> such that a few diagrams are commutative (up to homotopy). A module spectrum <span class="math inline">\(M\)</span> over <span class="math inline">\(E\)</span> is one equipped with a map <span class="math inline">\(E \wedge M \rightarrow M\)</span>, where some other diagrams commute (also up to homotopy). We can actually extend this construction to <span class="math inline">\(\mathbf{Sp}\)</span>, with some more work, and this actually makes things very interesting. This is because maps between spectra in this category have a much richer structure: while <span class="math inline">\(\mathbf{HoSp}\)</span> is enriched over <span class="math inline">\(\mathbf{Ab}\)</span>, <span class="math inline">\(\mathbf{Sp}\)</span> is instead enriched over <span class="math inline">\(\mathbf{Top}\)</span>––the category of topological spaces, which has a much richer structure. This allows us to talk about homotopies between maps of spectra, and homotopies between homotopies, and so on. The complex structure of the mapping spaces makes the theory of spectra very interesting and deeply intertwined with algebra. Indeed, this discussion sets the stage for doing more complex algebra (and even algebraic geometry) with spectra. This area of research was dubbed “brave new algebra”, which is pretty apt name if you ask me. If you’re interested in this sort of perspective I urge you to check out this lecture given by Tomer Schlank <a href="https://youtu.be/YY-scFduSos?si=9_q_R3tMg2EifV9R" target="_blank">here</a>. For me it was really eye-opening overview of the “brave new algebra” philosophy and kickstarted my interest in stable homotopy theory.</p>
 <p>Let’s return to the smash product. For a spectrum <span class="math inline">\(X\)</span> and a map of spectra <span class="math inline">\(f:X\rightarrow Y\)</span>, we define <span class="math inline">\(X^{(k)}=\bigwedge^k X\)</span> to be the <span class="math inline">\(k\)</span>-fold smash product and <span class="math inline">\(f^{(k)}:X^{(k)}\rightarrow Y^{(k)}\)</span> is the evident map.</p>
 <div id="def-smash.nil" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3</strong></span> A map <span class="math inline">\(f:X\rightarrow Y\)</span> is <strong>smash nilpotent</strong> if <span class="math inline">\(f^{(k)}\)</span> is nullhomotopic for some <span class="math inline">\(k\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 3</strong></span> <strong>&nbsp;</strong></p>
+<p>A map <span class="math inline">\(f:X\rightarrow Y\)</span> is <strong>smash nilpotent</strong> if <span class="math inline">\(f^{(k)}\)</span> is nullhomotopic for some <span class="math inline">\(k\)</span>.</p>
 </div>
 <p>For a homology theory <span class="math inline">\(E_*\)</span>, another equivalent definition of the <span class="math inline">\(E\)</span>-homology of a spectrum <span class="math inline">\(X\)</span> is <span class="math inline">\(E_*(X)=\pi_*(E\wedge X)\)</span>. Using this, we can rewrite the nilpotence theorem as follows:</p>
 <div id="thm-nilpotence.smash" class="theorem">
@@ -429,7 +436,8 @@ E^k(X)=[X,\Sigma^k E]=[\Sigma^{-k} X, E]=[X,E]_{-k}
 <p>This is clearly rewriting the nilpotence theorem in a more natural way for spectra: <span class="math inline">\(MU\)</span> detects nilpotent maps (i.e.&nbsp;homotopically trivial maps) in <span class="math inline">\(\mathbf{HoSp}\)</span> just as it did with spaces.</p>
 <p>An important corollary is the following:</p>
 <div id="thm-nil.cor" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2</strong></span> Let <span class="math inline">\(W\)</span>,<span class="math inline">\(X\)</span>, and <span class="math inline">\(Y\)</span> all be <span class="math inline">\(p\)</span>-local finite spectra and let <span class="math inline">\(f:X\rightarrow Y\)</span> be a map. Then the map <span class="math inline">\(W\wedge f^{(k)}\)</span> is nullhomotopic for <span class="math inline">\(k\)</span> sufficiently large if the induced map <span class="math inline">\(K(n)_*(W\wedge f)\)</span> is the trivial homomorphism for all <span class="math inline">\(n\geq 0\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 2</strong></span> <strong>&nbsp;</strong></p>
+<p>Let <span class="math inline">\(W\)</span>,<span class="math inline">\(X\)</span>, and <span class="math inline">\(Y\)</span> all be <span class="math inline">\(p\)</span>-local finite spectra and let <span class="math inline">\(f:X\rightarrow Y\)</span> be a map. Then the map <span class="math inline">\(W\wedge f^{(k)}\)</span> is nullhomotopic for <span class="math inline">\(k\)</span> sufficiently large if the induced map <span class="math inline">\(K(n)_*(W\wedge f)\)</span> is the trivial homomorphism for all <span class="math inline">\(n\geq 0\)</span>.</p>
 </div>
 <p>It is from this corollary that we will prove the TST. This post is getting a little long, so I’ll break it into two. This concludes the first part.</p>
 

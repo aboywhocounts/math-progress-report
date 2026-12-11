@@ -115,6 +115,7 @@ As for its cohomology, computations of homotopy groups in classical homotopy the
 Clearly, $S_n$ is quite complicated, Ravenel writes that it's profinite and is describable as a "$p$-adic Lie group". Therefore, the nuances of the calculations won't be touched on. The cohomological calculations are made using "continuous mod $p$ cohomology", but I confess I don't really understand what that means. The full picture is described in Chapter 6 of the Green Book.
 
 :::{#thm-Sn-coh}
+**&nbsp;**
 
 1. $H^*(S_n)$ is finitely generated as an algebra.
 2. If $n$ is not divisible by $p-1$, then $H^i(S_n) = 0$ for $i > n^2$, and for $0 \leq i \leq n^2$, 
@@ -128,6 +129,7 @@ Clearly, $S_n$ is quite complicated, Ravenel writes that it's profinite and is d
 Part 1 helps us with the computational complexity of the cohomology of $S_n$, and part 2 tells us that when $S_n$ is torsion-free ($S_n$ has no elements of finite order prime to $p$, since it's a pro-$p$-group, i.e. a projective limit of finite $p$-groups), its cohomology groups have nice symmetry and there is a nice bound on how complicated they get. 
 
 :::{#thm-Sn-torsion}
+**&nbsp;**
 
 All finite abelian subgroups of $S_n$ are cyclic. $S_n$ contains an element of order $p^{i+1}$ if and only if $n$ is divisible by $(p-1)p^i$. 
 :::

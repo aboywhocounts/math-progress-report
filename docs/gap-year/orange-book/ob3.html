@@ -95,6 +95,7 @@ window.MathJax = Object.assign(window.MathJax, {
       Ab: ["\\mathbf{Ab}"],
       HoSp: ["\\mathbf{HoSp}"],
       Sp: ["\\mathbf{Sp}"],
+      A: ["\\mathcal{A}"],
 
       arr: ["\\xrightarrow{#1}", 1],
       larr: ["\\xleftarrow{#1}", 1],
@@ -256,13 +257,25 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../gap-year/orange-book/ob5-pt1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 5: Spectra and the Thick Subcategory Theorem (Part 1)</span></a>
+ <span class="menu-text">Chapter 5 (Part 1): Spectra and the Thick Subcategory Theorem</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../gap-year/orange-book/ob5-pt2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 5: Spectra and the Thick Subcategory Theorem (Part 2)</span></a>
+ <span class="menu-text">Chapter 5 (Part 2): Spectra and the Thick Subcategory Theorem</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../gap-year/orange-book/ob6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 6: The Periodicity Theorem</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../gap-year/orange-book/ob6-appendix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 6: The Periodicity Theorem (Appendix)</span></a>
   </div>
 </li>
       </ul>
@@ -381,6 +394,7 @@ MU^*(X\times Y)\cong MU^*(X)\otimes_{MU^*} MU^*(Y)
 </div>
 <p>FGLs are invertible; the inverse of <span class="math inline">\(F(x,y)\)</span> is the FGL <span class="math inline">\(i(x)\)</span> such that <span class="math inline">\(F(x,i(x))=0\)</span></p>
 <div id="ex-fgl">
+<p><strong>&nbsp;</strong></p>
 <ol type="1">
 <li>Additive FGL: <span class="math inline">\(F(x,y)=x+y\)</span>. Its inverse is <span class="math inline">\(i(x)=-x\)</span>.</li>
 <li>Multiplicative FGL: <span class="math inline">\(F(x,y)=x+y+xy=(1+x)(1-y)-1\)</span>. Its inverse is <span class="math inline">\(i(x)=\frac{-x}{1+x}\)</span>.</li>
@@ -426,7 +440,8 @@ MU^*(\CC P^{\infty}\times \CC P^{\infty})\cong MU^*[[x\otimes 1,1\otimes x]]
 \]</span></p>
 <p>For example, if <span class="math inline">\(F\)</span> is the additive FGL, <span class="math inline">\([n](x)=nx\)</span> and if <span class="math inline">\(F\)</span> is the multiplicative FGL, <span class="math inline">\([n](x)=(1+x)^n-1\)</span>. Of particular interest are the <span class="math inline">\(p\)</span>-series. Operating in characteristic <span class="math inline">\(p\)</span>, the leading term is always <span class="math inline">\(ax^q\)</span> where <span class="math inline">\(q=p^h\)</span>. We make the following definition.</p>
 <div id="def-height" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3</strong></span> Let <span class="math inline">\(F(x,y)\)</span> be a FGL over a ring <span class="math inline">\(R\)</span> in which the prime number <span class="math inline">\(p\)</span> is not a unit. If the <span class="math inline">\(\mod p\)</span> reduction of <span class="math inline">\([p](x)\)</span> has the form <span class="math display">\[
+<p><span class="theorem-title"><strong>Definition 3</strong></span> <strong>&nbsp;</strong></p>
+<p>Let <span class="math inline">\(F(x,y)\)</span> be a FGL over a ring <span class="math inline">\(R\)</span> in which the prime number <span class="math inline">\(p\)</span> is not a unit. If the <span class="math inline">\(\mod p\)</span> reduction of <span class="math inline">\([p](x)\)</span> has the form <span class="math display">\[
 [p](x)=ax^{p^h} + \text{higher terms}
 \]</span></p>
 <p>with <span class="math inline">\(a\)</span> invertible, then we say that <span class="math inline">\(F\)</span> has height <span class="math inline">\(h\)</span> at <span class="math inline">\(p\)</span>. If <span class="math inline">\([p](x)=0 \mod p\)</span>, then the height is infinity.</p>
@@ -456,14 +471,16 @@ V_p=\ZZp[v_1,v_2,...]
 \]</span></p>
 <p>which is the result of tensoring away the frivolous generators. In another post I’ll discuss this more, given its prevalence in modern research, but it seems quite complicated at the moment, and since the book operates with <span class="math inline">\(MU\)</span>-theory so will I.</p>
 <p>Using these theorems, we can prove some results that similar to results in chapter 1.</p>
-<div id="cor">
+<div class="corollary">
+<p><strong>&nbsp;</strong></p>
 <p>Suppose <span class="math inline">\(M\)</span> is a <span class="math inline">\(p\)</span>-local module in <span class="math inline">\(\mathbf{C \Gamma}\)</span> (i.e.&nbsp;<span class="math inline">\(M\otimes \ZZp\cong M\)</span>) and <span class="math inline">\(x\in M\)</span>. 1. If <span class="math inline">\(x\)</span> is annihilated by some power of <span class="math inline">\(v_n\)</span>, then it is annihilated by some power of <span class="math inline">\(v_{n-1}\)</span>. In other words, if <span class="math inline">\(v_n^{-1} M=0\)</span> (each element in <span class="math inline">\(M\)</span> is annihilated by some power of <span class="math inline">\(v_n\)</span>), then <span class="math inline">\(v_{n-1}^{-1} M=0\)</span>.</p>
 </div>
 <p>This statement is analogous to the statement about Morava K-theory, where we saw that if <span class="math inline">\(\overline{K(n)}_*(X)=0\)</span>, then <span class="math inline">\(\overline{K(n-1)}_*(X)=0\)</span> if <span class="math inline">\(X\)</span> is <span class="math inline">\(p\)</span>-local and finite.</p>
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>For the second part of 1., we know <span class="math inline">\(M\)</span> has a finite filtration with subquotients isomorphic to a suspension of <span class="math inline">\(L/I_{p,m}\)</span>. If <span class="math inline">\(m\leq n\)</span>, then <span class="math inline">\(v_n\notin I_{p,m}\)</span> and so <span class="math inline">\(v_n\)</span> will act freely on <span class="math inline">\(M\)</span>, contradicting oour assumption that <span class="math inline">\(v_n^{-1}M=0\)</span>. Thus, all <span class="math inline">\(m\)</span> must be greater or equal to <span class="math inline">\(n+1\)</span>. In each of these layers, <span class="math inline">\(v_{n-1}\in I_{p,m}\)</span> and so if <span class="math inline">\(x\in M\)</span>, say <span class="math inline">\(x\in F_k M\)</span>, then <span class="math inline">\(v_{n-1} x=0\)</span> in <span class="math inline">\(F_k/F_{k-1}M\)</span> and so <span class="math inline">\(v_{n-1}\in F_{k-1}M\)</span>. One then repeats this procedure <span class="math inline">\(k-1\)</span> more times and since the filtration is finite, this will terminate and thus <span class="math inline">\(v_{n-1}^{-1} M=0\)</span>.</p>
 </div>
-<div id="cor">
+<div class="corollary">
+<p><strong>&nbsp;</strong></p>
 <ol start="2" type="1">
 <li>If <span class="math inline">\(x\neq 0\)</span>, then there is an <span class="math inline">\(n\)</span> such that <span class="math inline">\(v_n^k x\neq 0\)</span> for any <span class="math inline">\(k\)</span>. So, if <span class="math inline">\(M\)</span> is nontrivial, then so is <span class="math inline">\(v_n^{-1}\)</span> for any sufficiently large <span class="math inline">\(n\)</span>.</li>
 </ol>
@@ -472,20 +489,23 @@ V_p=\ZZp[v_1,v_2,...]
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>For any <span class="math inline">\(M\in \mathbf{C \Gamma}\)</span>, the filtration that it admits via the Landweber filtration theorem must be finite. All subquotients will have the form <span class="math inline">\(\Sigma^i L/I_{p,m}\)</span> for some <span class="math inline">\(m\)</span>, and all we have to do is take <span class="math inline">\(n\)</span> large enough so that <span class="math inline">\(n&gt;m\)</span> for all <span class="math inline">\(m\)</span> appearing in the subquotients and thus this <span class="math inline">\(v_n\)</span> will act freely on <span class="math inline">\(M\)</span> and so <span class="math inline">\(v_n^{-1}M\)</span> will be nontrivial.</p>
 </div>
-<div id="cor">
+<div class="corollary">
+<p><strong>&nbsp;</strong></p>
 <ol start="3" type="1">
 <li>If <span class="math inline">\(v_{n-1}^{-1}M=0\)</span> then there exists a positive integer <span class="math inline">\(k\)</span> such that multiplication by <span class="math inline">\(v_n^k\)</span> in <span class="math inline">\(M\)</span> commutes with action of <span class="math inline">\(\Gamma\)</span>.</li>
 </ol>
 </div>
 <p>If we replace the functor <span class="math inline">\(\overline{K(n)_*}\)</span> in the the periodicity theorem with the functor <span class="math inline">\(v_n^{-1}\overline{MU}_{(p)*}\)</span>, (which is fine according to Ravenel, and this makes sense given the metaphor we’re trying to understand), then we can see that this is an algebraic analogue of the periodicity theorem since the theorem is saying that for certain spaces (<span class="math inline">\(p\)</span>-local, finite type) there is a topological self-map that induces multiplication by some power of <span class="math inline">\(v_n\)</span> on <span class="math inline">\(\overline{K(n)}_*(X)\)</span> that is an isomorphism. It isn’t explicit in the theorem statement, but recall that the <span class="math inline">\(d\)</span> of the theorem is a multiple of <span class="math inline">\(2p^n-1\)</span> for <span class="math inline">\(n&gt;0\)</span>. Algebraically, this multiplication must intertwine with the inherent action of <span class="math inline">\(\Gamma\)</span> for it to be a valid isomorphism, and this is exactly what this part of the corollary is saying. The statement that follows is the converse of this.</p>
-<div id="cor">
+<div class="corollary">
+<p><strong>&nbsp;</strong></p>
 <ol start="4" type="1">
 <li>Conversely, if <span class="math inline">\(v_{n-1}^{-1}M=0\)</span> is nontrivial, then there is no positive integer <span class="math inline">\(k\)</span> such that multiplication by <span class="math inline">\(v_n^k\)</span> in <span class="math inline">\(M\)</span> commutes with the action of <span class="math inline">\(\Gamma\)</span> on <span class="math inline">\(x\)</span>.</li>
 </ol>
 </div>
 <p>If we trust that the two functors <span class="math inline">\(\overline{K(n)_*}\)</span> and <span class="math inline">\(v_n^{-1}\overline{MU}_{(p)*}\)</span> are essentially doing the same thing, albeit in different worlds, we can mimic the definition of type for modules in <span class="math inline">\(\mathbf{C \Gamma}\)</span>. We will say that a <span class="math inline">\(p\)</span>-local module <span class="math inline">\(M\in \mathbf{C \Gamma}\)</span> has <strong>type <span class="math inline">\(n\)</span></strong> if <span class="math inline">\(n\)</span> is the first positive integer such that <span class="math inline">\(v_n^{-1}M\neq 0\)</span>. Here, <span class="math inline">\(p\)</span>-local just means that <span class="math inline">\(M\otimes \ZZp\cong M\)</span>. A homomorphism <span class="math inline">\(f:\Sigma^d M\rightarrow M\)</span> in <span class="math inline">\(\mathbf{C \Gamma}\)</span> is a <strong><span class="math inline">\(v_n\)</span>-map</strong> if it induces an ismorphism on <span class="math inline">\(v_n^{-1}M\)</span> and is the trivial on <span class="math inline">\(v_m^{-1}M\)</span> for <span class="math inline">\(m\neq n\)</span>.</p>
 <p>Using this definition we can prove a final corollary of the Landweber filtration theorem.</p>
-<div id="cor">
+<div class="corollary">
+<p><strong>&nbsp;</strong></p>
 <p>For a <span class="math inline">\(p\)</span>-local module <span class="math inline">\(M\in \mathbf{C \Gamma}\)</span>, if <span class="math inline">\(v_{n-1}^{-1}M\)</span> is nontrivial, then <span class="math inline">\(M\)</span> does not admit a <span class="math inline">\(v_n\)</span>-map.</p>
 </div>
 <div class="proof">

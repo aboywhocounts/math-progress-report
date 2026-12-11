@@ -8,6 +8,7 @@ date: 2026-11-17
 There is one last ingredient we need to prove the corollary in part 1 and thus the TST. It is called the **Spanier-Whitehead dual** and is analogous to the linear dual of a finite dimensional vector space. Its fundamental properties are captured in the following theorem.
 
 :::{#thm-SpanWhite.dual}
+**&nbsp;**
 
 Let $X$ be a finite spectrum. Then, we may associate to $X$ a homotopically unique finite spectrum $DX$ called the Spanier-Whitehead dual with the following properites:
 
@@ -57,6 +58,8 @@ $$
 is a cofiber sequence, so that $C_f=DX\wedge X$. It's a fact that such a $W$ always exists in $\HoSp$ and that in our case $W$ is also finite.
 
 :::{#lem-ob5}
+**&nbsp;**
+
 With the above notation, there is a cofiber sequence
 
 $$
